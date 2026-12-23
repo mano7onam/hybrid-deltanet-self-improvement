@@ -1,0 +1,7917 @@
+{
+  "model_id": "Qwen/Qwen3.5-4B",
+  "seed": 9090,
+  "baseline_r0": {
+    "mbpp80": {
+      "summary": {
+        "n": 80,
+        "p1_pct": 57.5,
+        "p4_pct": 73.75,
+        "p8_pct": 73.75,
+        "total_uniq_ast": 93,
+        "mean_ast_dist": 0.0911,
+        "dn_top1": 0.8201,
+        "dn_eff_rank": 9.727,
+        "dn_eff_nosink": 15.994
+      },
+      "items": [
+        {
+          "task_id": 11,
+          "n_ok": 1,
+          "p1": 0.25,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 12,
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 2,
+          "ast_dist": 0.1127
+        },
+        {
+          "task_id": 14,
+          "n_ok": 1,
+          "p1": 0.25,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 16,
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 17,
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 18,
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 19,
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 2,
+          "ast_dist": 0.2205
+        },
+        {
+          "task_id": 20,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 56,
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 2,
+          "ast_dist": 0.0508
+        },
+        {
+          "task_id": 57,
+          "n_ok": 1,
+          "p1": 0.25,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 58,
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 3,
+          "ast_dist": 0.2689
+        },
+        {
+          "task_id": 59,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 61,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 62,
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 2,
+          "ast_dist": 0.1127
+        },
+        {
+          "task_id": 63,
+          "n_ok": 1,
+          "p1": 0.25,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 64,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 65,
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 2,
+          "ast_dist": 0.2156
+        },
+        {
+          "task_id": 66,
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 67,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 68,
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 3,
+          "ast_dist": 0.1255
+        },
+        {
+          "task_id": 69,
+          "n_ok": 3,
+          "p1": 0.75,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 3,
+          "ast_dist": 0.0165
+        },
+        {
+          "task_id": 70,
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 2,
+          "ast_dist": 0.0991
+        },
+        {
+          "task_id": 71,
+          "n_ok": 1,
+          "p1": 0.25,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 72,
+          "n_ok": 1,
+          "p1": 0.25,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 74,
+          "n_ok": 2,
+          "p1": 0.5,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 2,
+          "ast_dist": 0.0561
+        },
+        {
+          "task_id": 75,
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 77,
+          "n_ok": 3,
+          "p1": 0.75,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 79,
+          "n_ok": 1,
+          "p1": 0.25,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 80,
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 82,
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 83,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 84,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 85,
+          "n_ok": 1,
+          "p1": 0.25,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 86,
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 2,
+          "ast_dist": 0.0371
+        },
+        {
+          "task_id": 87,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 88,
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 2,
+          "ast_dist": 0.3685
+        },
+        {
+          "task_id": 89,
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 90,
+          "n_ok": 1,
+          "p1": 0.25,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 91,
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 92,
+          "n_ok": 2,
+          "p1": 0.5,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 2,
+          "ast_dist": 0.0358
+        },
+        {
+          "task_id": 93,
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 94,
+          "n_ok": 1,
+          "p1": 0.25,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 95,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 96,
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 2,
+          "ast_dist": 0.0366
+        },
+        {
+          "task_id": 97,
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 2,
+          "ast_dist": 0.3509
+        },
+        {
+          "task_id": 98,
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 3,
+          "ast_dist": 0.2204
+        },
+        {
+          "task_id": 99,
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 2,
+          "ast_dist": 0.0588
+        },
+        {
+          "task_id": 100,
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 4,
+          "ast_dist": 0.1433
+        },
+        {
+          "task_id": 101,
+          "n_ok": 1,
+          "p1": 0.25,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 102,
+          "n_ok": 3,
+          "p1": 0.75,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 2,
+          "ast_dist": 0.1672
+        },
+        {
+          "task_id": 103,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 104,
+          "n_ok": 3,
+          "p1": 0.75,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 105,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 106,
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 2,
+          "ast_dist": 0.1953
+        },
+        {
+          "task_id": 108,
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 109,
+          "n_ok": 2,
+          "p1": 0.5,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 2,
+          "ast_dist": 0.1898
+        },
+        {
+          "task_id": 111,
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 113,
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 2,
+          "ast_dist": 0.3998
+        },
+        {
+          "task_id": 115,
+          "n_ok": 1,
+          "p1": 0.25,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 116,
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 117,
+          "n_ok": 3,
+          "p1": 0.75,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 2,
+          "ast_dist": 0.1953
+        },
+        {
+          "task_id": 118,
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 119,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 120,
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 3,
+          "ast_dist": 0.1742
+        },
+        {
+          "task_id": 123,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 124,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 125,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 126,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 127,
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 128,
+          "n_ok": 2,
+          "p1": 0.5,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 129,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 130,
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 3,
+          "ast_dist": 0.1919
+        },
+        {
+          "task_id": 131,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 132,
+          "n_ok": 1,
+          "p1": 0.25,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 133,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 135,
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 137,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 138,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 139,
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": 140,
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 2,
+          "ast_dist": 0.1464
+        }
+      ]
+    },
+    "humaneval80": {
+      "summary": {
+        "n": 80,
+        "p1_pct": 42.81,
+        "p4_pct": 47.5,
+        "p8_pct": 47.5,
+        "total_uniq_ast": 58,
+        "mean_ast_dist": 0.0666
+      },
+      "items": [
+        {
+          "task_id": "HumanEval/0",
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/1",
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/2",
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/3",
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/4",
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/5",
+          "n_ok": 3,
+          "p1": 0.75,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 2,
+          "ast_dist": 0.1124
+        },
+        {
+          "task_id": "HumanEval/6",
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/7",
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/8",
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/9",
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/10",
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/11",
+          "n_ok": 3,
+          "p1": 0.75,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 3,
+          "ast_dist": 0.3529
+        },
+        {
+          "task_id": "HumanEval/12",
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/13",
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 3,
+          "ast_dist": 0.1941
+        },
+        {
+          "task_id": "HumanEval/14",
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 2,
+          "ast_dist": 0.0648
+        },
+        {
+          "task_id": "HumanEval/15",
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 2,
+          "ast_dist": 0.1142
+        },
+        {
+          "task_id": "HumanEval/16",
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 2,
+          "ast_dist": 0.0774
+        },
+        {
+          "task_id": "HumanEval/17",
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/18",
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/19",
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/20",
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/21",
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/22",
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/23",
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/24",
+          "n_ok": 3,
+          "p1": 0.75,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 2,
+          "ast_dist": 0.0277
+        },
+        {
+          "task_id": "HumanEval/25",
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/26",
+          "n_ok": 3,
+          "p1": 0.75,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/27",
+          "n_ok": 2,
+          "p1": 0.5,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 2,
+          "ast_dist": 0.3828
+        },
+        {
+          "task_id": "HumanEval/28",
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/29",
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/30",
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/31",
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/32",
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/33",
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/34",
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 2,
+          "ast_dist": 0.0528
+        },
+        {
+          "task_id": "HumanEval/35",
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 2,
+          "ast_dist": 0.1127
+        },
+        {
+          "task_id": "HumanEval/36",
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/37",
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/38",
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/39",
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/40",
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/41",
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/42",
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/43",
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/44",
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/45",
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/46",
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/47",
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/48",
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/49",
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 2,
+          "ast_dist": 0.0918
+        },
+        {
+          "task_id": "HumanEval/50",
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/51",
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/52",
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/53",
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/54",
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/55",
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 2,
+          "ast_dist": 0.0878
+        },
+        {
+          "task_id": "HumanEval/56",
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 2,
+          "ast_dist": 0.0811
+        },
+        {
+          "task_id": "HumanEval/57",
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/58",
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/59",
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 2,
+          "ast_dist": 0.0602
+        },
+        {
+          "task_id": "HumanEval/60",
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 2,
+          "ast_dist": 0.1629
+        },
+        {
+          "task_id": "HumanEval/61",
+          "n_ok": 2,
+          "p1": 0.5,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 2,
+          "ast_dist": 0.1217
+        },
+        {
+          "task_id": "HumanEval/62",
+          "n_ok": 3,
+          "p1": 0.75,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 2,
+          "ast_dist": 0.0439
+        },
+        {
+          "task_id": "HumanEval/63",
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/64",
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/65",
+          "n_ok": 1,
+          "p1": 0.25,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/66",
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 2,
+          "ast_dist": 0.2552
+        },
+        {
+          "task_id": "HumanEval/67",
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/68",
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/69",
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/70",
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/71",
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/72",
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/73",
+          "n_ok": 1,
+          "p1": 0.25,
+          "p4": 1.0,
+          "p8": 1.0,
+          "uniq_ast": 1,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/74",
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/75",
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/76",
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/77",
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/78",
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        },
+        {
+          "task_id": "HumanEval/79",
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0,
+          "p8": 0.0,
+          "uniq_ast": 0,
+          "ast_dist": 0.0
+        }
+      ]
+    },
+    "gsm8k64": {
+      "summary": {
+        "n": 64,
+        "p1_pct": 7.81,
+        "p4_pct": 12.5
+      },
+      "items": [
+        {
+          "idx": 0,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 1,
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0
+        },
+        {
+          "idx": 2,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 3,
+          "n_ok": 2,
+          "p1": 0.5,
+          "p4": 1.0
+        },
+        {
+          "idx": 4,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 5,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 6,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 7,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 8,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 9,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 10,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 11,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 12,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 13,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 14,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 15,
+          "n_ok": 1,
+          "p1": 0.25,
+          "p4": 1.0
+        },
+        {
+          "idx": 16,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 17,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 18,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 19,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 20,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 21,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 22,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 23,
+          "n_ok": 2,
+          "p1": 0.5,
+          "p4": 1.0
+        },
+        {
+          "idx": 24,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 25,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 26,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 27,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 28,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 29,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 30,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 31,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 32,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 33,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 34,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 35,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 36,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 37,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 38,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 39,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 40,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 41,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 42,
+          "n_ok": 1,
+          "p1": 0.25,
+          "p4": 1.0
+        },
+        {
+          "idx": 43,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 44,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 45,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 46,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 47,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 48,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 49,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 50,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 51,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 52,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 53,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 54,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 55,
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0
+        },
+        {
+          "idx": 56,
+          "n_ok": 2,
+          "p1": 0.5,
+          "p4": 1.0
+        },
+        {
+          "idx": 57,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 58,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 59,
+          "n_ok": 4,
+          "p1": 1.0,
+          "p4": 1.0
+        },
+        {
+          "idx": 60,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 61,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 62,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        },
+        {
+          "idx": 63,
+          "n_ok": 0,
+          "p1": 0.0,
+          "p4": 0.0
+        }
+      ]
+    }
+  },
+  "arms": {
+    "Standard_GRPO_FullAttnOnly_4B": {
+      "scope": "fullattn_only",
+      "rank": 48,
+      "use_asym": false,
+      "use_sw": false,
+      "trainable_params": 9437184,
+      "rounds": [
+        {
+          "round": 1,
+          "train_solved": 9,
+          "train_uniq_algos": 20,
+          "w2_rescued_deadzone": 0,
+          "train_stats": {
+            "loss": -0.0287,
+            "mean_entropy": 0.161,
+            "n_used": 25
+          }
+        },
+        {
+          "round": 2,
+          "train_solved": 10,
+          "train_uniq_algos": 26,
+          "w2_rescued_deadzone": 0,
+          "train_stats": {
+            "loss": -0.0939,
+            "mean_entropy": 0.1963,
+            "n_used": 11
+          }
+        },
+        {
+          "round": 3,
+          "train_solved": 11,
+          "train_uniq_algos": 22,
+          "w2_rescued_deadzone": 0,
+          "train_stats": {
+            "loss": 0.01,
+            "mean_entropy": 0.1561,
+            "n_used": 21
+          }
+        },
+        {
+          "round": 4,
+          "train_solved": 10,
+          "train_uniq_algos": 21,
+          "w2_rescued_deadzone": 0,
+          "train_stats": {
+            "loss": -0.0427,
+            "mean_entropy": 0.1843,
+            "n_used": 14
+          }
+        }
+      ],
+      "final_eval": {
+        "mbpp80": {
+          "summary": {
+            "n": 80,
+            "p1_pct": 68.75,
+            "p4_pct": 81.25,
+            "p8_pct": 81.25,
+            "total_uniq_ast": 101,
+            "mean_ast_dist": 0.0989,
+            "dn_top1": 0.8136,
+            "dn_eff_rank": 9.874,
+            "dn_eff_nosink": 16.033
+          },
+          "items": [
+            {
+              "task_id": 11,
+              "n_ok": 3,
+              "p1": 0.75,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 3,
+              "ast_dist": 0.0903
+            },
+            {
+              "task_id": 12,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.1127
+            },
+            {
+              "task_id": 14,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 16,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 3,
+              "ast_dist": 0.4224
+            },
+            {
+              "task_id": 17,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 18,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 19,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.2205
+            },
+            {
+              "task_id": 20,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 56,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 57,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 3,
+              "ast_dist": 0.1955
+            },
+            {
+              "task_id": 58,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.2818
+            },
+            {
+              "task_id": 59,
+              "n_ok": 1,
+              "p1": 0.25,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 61,
+              "n_ok": 2,
+              "p1": 0.5,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.5967
+            },
+            {
+              "task_id": 62,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 63,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 64,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 65,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.2823
+            },
+            {
+              "task_id": 66,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 67,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 68,
+              "n_ok": 3,
+              "p1": 0.75,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.0992
+            },
+            {
+              "task_id": 69,
+              "n_ok": 3,
+              "p1": 0.75,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.0112
+            },
+            {
+              "task_id": 70,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.0352
+            },
+            {
+              "task_id": 71,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 4,
+              "ast_dist": 0.0143
+            },
+            {
+              "task_id": 72,
+              "n_ok": 2,
+              "p1": 0.5,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 74,
+              "n_ok": 2,
+              "p1": 0.5,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.3628
+            },
+            {
+              "task_id": 75,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 77,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 79,
+              "n_ok": 1,
+              "p1": 0.25,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 80,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 82,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 83,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 84,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 85,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 86,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 87,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 88,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.2764
+            },
+            {
+              "task_id": 89,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 90,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 91,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 92,
+              "n_ok": 1,
+              "p1": 0.25,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 93,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 94,
+              "n_ok": 3,
+              "p1": 0.75,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 95,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 96,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.0366
+            },
+            {
+              "task_id": 97,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.0528
+            },
+            {
+              "task_id": 98,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 3,
+              "ast_dist": 0.0767
+            },
+            {
+              "task_id": 99,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 3,
+              "ast_dist": 0.4693
+            },
+            {
+              "task_id": 100,
+              "n_ok": 3,
+              "p1": 0.75,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 3,
+              "ast_dist": 0.1275
+            },
+            {
+              "task_id": 101,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 102,
+              "n_ok": 1,
+              "p1": 0.25,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 103,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 104,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 105,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 106,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 3,
+              "ast_dist": 0.1936
+            },
+            {
+              "task_id": 108,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 109,
+              "n_ok": 2,
+              "p1": 0.5,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.6619
+            },
+            {
+              "task_id": 111,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 113,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.3428
+            },
+            {
+              "task_id": 115,
+              "n_ok": 2,
+              "p1": 0.5,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.1835
+            },
+            {
+              "task_id": 116,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 117,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 118,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 119,
+              "n_ok": 1,
+              "p1": 0.25,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 120,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 3,
+              "ast_dist": 0.3635
+            },
+            {
+              "task_id": 123,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 124,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 125,
+              "n_ok": 1,
+              "p1": 0.25,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 126,
+              "n_ok": 1,
+              "p1": 0.25,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 127,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 128,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 129,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 130,
+              "n_ok": 3,
+              "p1": 0.75,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 3,
+              "ast_dist": 0.2246
+            },
+            {
+              "task_id": 131,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 132,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 133,
+              "n_ok": 3,
+              "p1": 0.75,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 135,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 137,
+              "n_ok": 2,
+              "p1": 0.5,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 138,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 139,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 140,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            }
+          ]
+        },
+        "humaneval80": {
+          "summary": {
+            "n": 80,
+            "p1_pct": 44.38,
+            "p4_pct": 51.25,
+            "p8_pct": 51.25,
+            "total_uniq_ast": 59,
+            "mean_ast_dist": 0.051
+          },
+          "items": [
+            {
+              "task_id": "HumanEval/0",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/1",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/2",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/3",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/4",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/5",
+              "n_ok": 3,
+              "p1": 0.75,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.0417
+            },
+            {
+              "task_id": "HumanEval/6",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/7",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/8",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/9",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/10",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/11",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 4,
+              "ast_dist": 0.4107
+            },
+            {
+              "task_id": "HumanEval/12",
+              "n_ok": 3,
+              "p1": 0.75,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/13",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/14",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.0648
+            },
+            {
+              "task_id": "HumanEval/15",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.1142
+            },
+            {
+              "task_id": "HumanEval/16",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/17",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/18",
+              "n_ok": 1,
+              "p1": 0.25,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/19",
+              "n_ok": 1,
+              "p1": 0.25,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/20",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/21",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/22",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/23",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/24",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 3,
+              "ast_dist": 0.0594
+            },
+            {
+              "task_id": "HumanEval/25",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/26",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/27",
+              "n_ok": 2,
+              "p1": 0.5,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.2621
+            },
+            {
+              "task_id": "HumanEval/28",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/29",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/30",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/31",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/32",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/33",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/34",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.0528
+            },
+            {
+              "task_id": "HumanEval/35",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.1127
+            },
+            {
+              "task_id": "HumanEval/36",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/37",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/38",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/39",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/40",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/41",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/42",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/43",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/44",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/45",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/46",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/47",
+              "n_ok": 1,
+              "p1": 0.25,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/48",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/49",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/50",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/51",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/52",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/53",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/54",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/55",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.0878
+            },
+            {
+              "task_id": "HumanEval/56",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.0811
+            },
+            {
+              "task_id": "HumanEval/57",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/58",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/59",
+              "n_ok": 2,
+              "p1": 0.5,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.0903
+            },
+            {
+              "task_id": "HumanEval/60",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.1629
+            },
+            {
+              "task_id": "HumanEval/61",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.0608
+            },
+            {
+              "task_id": "HumanEval/62",
+              "n_ok": 3,
+              "p1": 0.75,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.0439
+            },
+            {
+              "task_id": "HumanEval/63",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/64",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/65",
+              "n_ok": 1,
+              "p1": 0.25,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/66",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.1914
+            },
+            {
+              "task_id": "HumanEval/67",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/68",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/69",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/70",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/71",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/72",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/73",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/74",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/75",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/76",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/77",
+              "n_ok": 1,
+              "p1": 0.25,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/78",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/79",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            }
+          ]
+        },
+        "gsm8k64": {
+          "summary": {
+            "n": 64,
+            "p1_pct": 9.77,
+            "p4_pct": 15.62
+          },
+          "items": [
+            {
+              "idx": 0,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 1,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0
+            },
+            {
+              "idx": 2,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 3,
+              "n_ok": 3,
+              "p1": 0.75,
+              "p4": 1.0
+            },
+            {
+              "idx": 4,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 5,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 6,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 7,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 8,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 9,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 10,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 11,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 12,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 13,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 14,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 15,
+              "n_ok": 2,
+              "p1": 0.5,
+              "p4": 1.0
+            },
+            {
+              "idx": 16,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 17,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 18,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 19,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 20,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 21,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 22,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 23,
+              "n_ok": 2,
+              "p1": 0.5,
+              "p4": 1.0
+            },
+            {
+              "idx": 24,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 25,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 26,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 27,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 28,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 29,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 30,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 31,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 32,
+              "n_ok": 1,
+              "p1": 0.25,
+              "p4": 1.0
+            },
+            {
+              "idx": 33,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 34,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 35,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 36,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 37,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 38,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 39,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 40,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 41,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 42,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 43,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 44,
+              "n_ok": 1,
+              "p1": 0.25,
+              "p4": 1.0
+            },
+            {
+              "idx": 45,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 46,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 47,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 48,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 49,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 50,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 51,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 52,
+              "n_ok": 3,
+              "p1": 0.75,
+              "p4": 1.0
+            },
+            {
+              "idx": 53,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 54,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 55,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0
+            },
+            {
+              "idx": 56,
+              "n_ok": 1,
+              "p1": 0.25,
+              "p4": 1.0
+            },
+            {
+              "idx": 57,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 58,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 59,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0
+            },
+            {
+              "idx": 60,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 61,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 62,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 63,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "AsymHybrid_FullAttnOnly_Full_4B": {
+      "scope": "fullattn_only",
+      "rank": 48,
+      "use_asym": true,
+      "use_sw": true,
+      "trainable_params": 9437184,
+      "rounds": [
+        {
+          "round": 1,
+          "train_solved": 10,
+          "train_uniq_algos": 31,
+          "w2_rescued_deadzone": 2,
+          "train_stats": {
+            "loss": -0.1453,
+            "mean_entropy": 0.2923,
+            "n_used": 34
+          }
+        },
+        {
+          "round": 2,
+          "train_solved": 10,
+          "train_uniq_algos": 36,
+          "w2_rescued_deadzone": 0,
+          "train_stats": {
+            "loss": -0.291,
+            "mean_entropy": 0.2771,
+            "n_used": 33
+          }
+        },
+        {
+          "round": 3,
+          "train_solved": 11,
+          "train_uniq_algos": 36,
+          "w2_rescued_deadzone": 0,
+          "train_stats": {
+            "loss": -0.1143,
+            "mean_entropy": 0.1806,
+            "n_used": 34
+          }
+        },
+        {
+          "round": 4,
+          "train_solved": 10,
+          "train_uniq_algos": 38,
+          "w2_rescued_deadzone": 1,
+          "train_stats": {
+            "loss": -0.1709,
+            "mean_entropy": 0.1527,
+            "n_used": 22
+          }
+        }
+      ],
+      "final_eval": {
+        "mbpp80": {
+          "summary": {
+            "n": 80,
+            "p1_pct": 70.62,
+            "p4_pct": 81.25,
+            "p8_pct": 81.25,
+            "total_uniq_ast": 83,
+            "mean_ast_dist": 0.024,
+            "dn_top1": 0.8085,
+            "dn_eff_rank": 10.018,
+            "dn_eff_nosink": 16.093
+          },
+          "items": [
+            {
+              "task_id": 11,
+              "n_ok": 2,
+              "p1": 0.5,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 12,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.1127
+            },
+            {
+              "task_id": 14,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 16,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 17,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 18,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 19,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 20,
+              "n_ok": 2,
+              "p1": 0.5,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 56,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 57,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.1142
+            },
+            {
+              "task_id": 58,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 59,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 61,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.0531
+            },
+            {
+              "task_id": 62,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 63,
+              "n_ok": 1,
+              "p1": 0.25,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 64,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 65,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 66,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 67,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 68,
+              "n_ok": 2,
+              "p1": 0.5,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.0713
+            },
+            {
+              "task_id": 69,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 70,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 71,
+              "n_ok": 3,
+              "p1": 0.75,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 72,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.0581
+            },
+            {
+              "task_id": 74,
+              "n_ok": 1,
+              "p1": 0.25,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 75,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 77,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 79,
+              "n_ok": 1,
+              "p1": 0.25,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 80,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 82,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 83,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 84,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 85,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 86,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 87,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 88,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 89,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 90,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 91,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 92,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 3,
+              "ast_dist": 0.0519
+            },
+            {
+              "task_id": 93,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 94,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 95,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 96,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 97,
+              "n_ok": 3,
+              "p1": 0.75,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 98,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.1349
+            },
+            {
+              "task_id": 99,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 100,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 3,
+              "ast_dist": 0.1211
+            },
+            {
+              "task_id": 101,
+              "n_ok": 1,
+              "p1": 0.25,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 102,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 103,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 104,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 105,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 106,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 108,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 109,
+              "n_ok": 1,
+              "p1": 0.25,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 111,
+              "n_ok": 1,
+              "p1": 0.25,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 113,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.1727
+            },
+            {
+              "task_id": 115,
+              "n_ok": 3,
+              "p1": 0.75,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.0581
+            },
+            {
+              "task_id": 116,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 117,
+              "n_ok": 3,
+              "p1": 0.75,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 118,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 119,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 120,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.0581
+            },
+            {
+              "task_id": 123,
+              "n_ok": 1,
+              "p1": 0.25,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 124,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 125,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 126,
+              "n_ok": 3,
+              "p1": 0.75,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 3,
+              "ast_dist": 0.1323
+            },
+            {
+              "task_id": 127,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 128,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 129,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 130,
+              "n_ok": 3,
+              "p1": 0.75,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 3,
+              "ast_dist": 0.247
+            },
+            {
+              "task_id": 131,
+              "n_ok": 3,
+              "p1": 0.75,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.0053
+            },
+            {
+              "task_id": 132,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 133,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 135,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 137,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 138,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 139,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 140,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            }
+          ]
+        },
+        "humaneval80": {
+          "summary": {
+            "n": 80,
+            "p1_pct": 47.81,
+            "p4_pct": 50.0,
+            "p8_pct": 50.0,
+            "total_uniq_ast": 45,
+            "mean_ast_dist": 0.0061
+          },
+          "items": [
+            {
+              "task_id": "HumanEval/0",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/1",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/2",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/3",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/4",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/5",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.0783
+            },
+            {
+              "task_id": "HumanEval/6",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/7",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/8",
+              "n_ok": 2,
+              "p1": 0.5,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/9",
+              "n_ok": 2,
+              "p1": 0.5,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/10",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/11",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/12",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/13",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.0528
+            },
+            {
+              "task_id": "HumanEval/14",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/15",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/16",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/17",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/18",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/19",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/20",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/21",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/22",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/23",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/24",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.0188
+            },
+            {
+              "task_id": "HumanEval/25",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/26",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/27",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/28",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/29",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/30",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/31",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/32",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/33",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/34",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/35",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/36",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/37",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/38",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/39",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/40",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/41",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/42",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/43",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/44",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/45",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/46",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/47",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.0063
+            },
+            {
+              "task_id": "HumanEval/48",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/49",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/50",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/51",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/52",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/53",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/54",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/55",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/56",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/57",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/58",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/59",
+              "n_ok": 1,
+              "p1": 0.25,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/60",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/61",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/62",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.0811
+            },
+            {
+              "task_id": "HumanEval/63",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/64",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/65",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/66",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/67",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/68",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/69",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/70",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/71",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/72",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/73",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/74",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/75",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/76",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/77",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/78",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/79",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            }
+          ]
+        },
+        "gsm8k64": {
+          "summary": {
+            "n": 64,
+            "p1_pct": 11.33,
+            "p4_pct": 17.19
+          },
+          "items": [
+            {
+              "idx": 0,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 1,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0
+            },
+            {
+              "idx": 2,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 3,
+              "n_ok": 2,
+              "p1": 0.5,
+              "p4": 1.0
+            },
+            {
+              "idx": 4,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 5,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 6,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 7,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 8,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 9,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 10,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 11,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 12,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 13,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 14,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 15,
+              "n_ok": 1,
+              "p1": 0.25,
+              "p4": 1.0
+            },
+            {
+              "idx": 16,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 17,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 18,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 19,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 20,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 21,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 22,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 23,
+              "n_ok": 3,
+              "p1": 0.75,
+              "p4": 1.0
+            },
+            {
+              "idx": 24,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 25,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 26,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 27,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 28,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 29,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 30,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 31,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 32,
+              "n_ok": 1,
+              "p1": 0.25,
+              "p4": 1.0
+            },
+            {
+              "idx": 33,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 34,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 35,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 36,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 37,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 38,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 39,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 40,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 41,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 42,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0
+            },
+            {
+              "idx": 43,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 44,
+              "n_ok": 1,
+              "p1": 0.25,
+              "p4": 1.0
+            },
+            {
+              "idx": 45,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 46,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 47,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 48,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 49,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 50,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 51,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 52,
+              "n_ok": 3,
+              "p1": 0.75,
+              "p4": 1.0
+            },
+            {
+              "idx": 53,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 54,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 55,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0
+            },
+            {
+              "idx": 56,
+              "n_ok": 2,
+              "p1": 0.5,
+              "p4": 1.0
+            },
+            {
+              "idx": 57,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 58,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 59,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0
+            },
+            {
+              "idx": 60,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 61,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 62,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 63,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "AsymHybrid_FullHybrid_Full_4B": {
+      "scope": "full_hybrid",
+      "rank": 16,
+      "use_asym": true,
+      "use_sw": true,
+      "trainable_params": 12386304,
+      "rounds": [
+        {
+          "round": 1,
+          "train_solved": 10,
+          "train_uniq_algos": 31,
+          "w2_rescued_deadzone": 2,
+          "train_stats": {
+            "loss": -0.1455,
+            "mean_entropy": 0.2935,
+            "n_used": 34
+          }
+        },
+        {
+          "round": 2,
+          "train_solved": 10,
+          "train_uniq_algos": 30,
+          "w2_rescued_deadzone": 0,
+          "train_stats": {
+            "loss": -0.2652,
+            "mean_entropy": 0.235,
+            "n_used": 34
+          }
+        },
+        {
+          "round": 3,
+          "train_solved": 12,
+          "train_uniq_algos": 37,
+          "w2_rescued_deadzone": 2,
+          "train_stats": {
+            "loss": -0.205,
+            "mean_entropy": 0.1947,
+            "n_used": 38
+          }
+        },
+        {
+          "round": 4,
+          "train_solved": 10,
+          "train_uniq_algos": 36,
+          "w2_rescued_deadzone": 2,
+          "train_stats": {
+            "loss": -0.2315,
+            "mean_entropy": 0.1809,
+            "n_used": 18
+          }
+        }
+      ],
+      "final_eval": {
+        "mbpp80": {
+          "summary": {
+            "n": 80,
+            "p1_pct": 66.88,
+            "p4_pct": 76.25,
+            "p8_pct": 76.25,
+            "total_uniq_ast": 83,
+            "mean_ast_dist": 0.0383,
+            "dn_top1": 0.8057,
+            "dn_eff_rank": 10.312,
+            "dn_eff_nosink": 16.412
+          },
+          "items": [
+            {
+              "task_id": 11,
+              "n_ok": 3,
+              "p1": 0.75,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.005
+            },
+            {
+              "task_id": 12,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 3,
+              "ast_dist": 0.3257
+            },
+            {
+              "task_id": 14,
+              "n_ok": 1,
+              "p1": 0.25,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 16,
+              "n_ok": 3,
+              "p1": 0.75,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.0774
+            },
+            {
+              "task_id": 17,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 18,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.0436
+            },
+            {
+              "task_id": 19,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 20,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 56,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 57,
+              "n_ok": 3,
+              "p1": 0.75,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.1111
+            },
+            {
+              "task_id": 58,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.2257
+            },
+            {
+              "task_id": 59,
+              "n_ok": 3,
+              "p1": 0.75,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.0534
+            },
+            {
+              "task_id": 61,
+              "n_ok": 1,
+              "p1": 0.25,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 62,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 63,
+              "n_ok": 1,
+              "p1": 0.25,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 64,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 65,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 66,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.0704
+            },
+            {
+              "task_id": 67,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 68,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 69,
+              "n_ok": 3,
+              "p1": 0.75,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.0162
+            },
+            {
+              "task_id": 70,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 71,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 72,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 74,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 75,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 77,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.0581
+            },
+            {
+              "task_id": 79,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 80,
+              "n_ok": 2,
+              "p1": 0.5,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 82,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 83,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 84,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 85,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 86,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 87,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 88,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 89,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.1127
+            },
+            {
+              "task_id": 90,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 91,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 92,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 93,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 94,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 95,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 96,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.0038
+            },
+            {
+              "task_id": 97,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 98,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 99,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 100,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 3,
+              "ast_dist": 0.0333
+            },
+            {
+              "task_id": 101,
+              "n_ok": 3,
+              "p1": 0.75,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 102,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.0677
+            },
+            {
+              "task_id": 103,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 104,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 105,
+              "n_ok": 3,
+              "p1": 0.75,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 106,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 108,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 109,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 111,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 113,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.0787
+            },
+            {
+              "task_id": 115,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.0581
+            },
+            {
+              "task_id": 116,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 117,
+              "n_ok": 2,
+              "p1": 0.5,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.4286
+            },
+            {
+              "task_id": 118,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 119,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 120,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.0247
+            },
+            {
+              "task_id": 123,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 124,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 125,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 126,
+              "n_ok": 1,
+              "p1": 0.25,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 127,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 128,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 129,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 130,
+              "n_ok": 2,
+              "p1": 0.5,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.2023
+            },
+            {
+              "task_id": 131,
+              "n_ok": 2,
+              "p1": 0.5,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 132,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.1503
+            },
+            {
+              "task_id": 133,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 135,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 137,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 138,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 139,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": 140,
+              "n_ok": 1,
+              "p1": 0.25,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            }
+          ]
+        },
+        "humaneval80": {
+          "summary": {
+            "n": 80,
+            "p1_pct": 40.62,
+            "p4_pct": 43.75,
+            "p8_pct": 43.75,
+            "total_uniq_ast": 41,
+            "mean_ast_dist": 0.0276
+          },
+          "items": [
+            {
+              "task_id": "HumanEval/0",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/1",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/2",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/3",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/4",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/5",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.1044
+            },
+            {
+              "task_id": "HumanEval/6",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/7",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/8",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/9",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/10",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/11",
+              "n_ok": 1,
+              "p1": 0.25,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/12",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/13",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.0528
+            },
+            {
+              "task_id": "HumanEval/14",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.0648
+            },
+            {
+              "task_id": "HumanEval/15",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/16",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/17",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/18",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/19",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/20",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/21",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/22",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/23",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/24",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/25",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/26",
+              "n_ok": 1,
+              "p1": 0.25,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/27",
+              "n_ok": 3,
+              "p1": 0.75,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.3446
+            },
+            {
+              "task_id": "HumanEval/28",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/29",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/30",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/31",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/32",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/33",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/34",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/35",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/36",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/37",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/38",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/39",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/40",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/41",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/42",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/43",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/44",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/45",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/46",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/47",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/48",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/49",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/50",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/51",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/52",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/53",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/54",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/55",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/56",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/57",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/58",
+              "n_ok": 2,
+              "p1": 0.5,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/59",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/60",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.1629
+            },
+            {
+              "task_id": "HumanEval/61",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/62",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/63",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/64",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/65",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/66",
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 1,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/67",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/68",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/69",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/70",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/71",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/72",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/73",
+              "n_ok": 3,
+              "p1": 0.75,
+              "p4": 1.0,
+              "p8": 1.0,
+              "uniq_ast": 2,
+              "ast_dist": 0.1813
+            },
+            {
+              "task_id": "HumanEval/74",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/75",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/76",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/77",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/78",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            },
+            {
+              "task_id": "HumanEval/79",
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0,
+              "p8": 0.0,
+              "uniq_ast": 0,
+              "ast_dist": 0.0
+            }
+          ]
+        },
+        "gsm8k64": {
+          "summary": {
+            "n": 64,
+            "p1_pct": 7.42,
+            "p4_pct": 14.06
+          },
+          "items": [
+            {
+              "idx": 0,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 1,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0
+            },
+            {
+              "idx": 2,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 3,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 4,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 5,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 6,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 7,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 8,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 9,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 10,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 11,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 12,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 13,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 14,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 15,
+              "n_ok": 1,
+              "p1": 0.25,
+              "p4": 1.0
+            },
+            {
+              "idx": 16,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 17,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 18,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 19,
+              "n_ok": 1,
+              "p1": 0.25,
+              "p4": 1.0
+            },
+            {
+              "idx": 20,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 21,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 22,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 23,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 24,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 25,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 26,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 27,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 28,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 29,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 30,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 31,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 32,
+              "n_ok": 1,
+              "p1": 0.25,
+              "p4": 1.0
+            },
+            {
+              "idx": 33,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 34,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 35,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 36,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 37,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 38,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 39,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 40,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 41,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 42,
+              "n_ok": 1,
+              "p1": 0.25,
+              "p4": 1.0
+            },
+            {
+              "idx": 43,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 44,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 45,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 46,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 47,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 48,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 49,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 50,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 51,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 52,
+              "n_ok": 1,
+              "p1": 0.25,
+              "p4": 1.0
+            },
+            {
+              "idx": 53,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 54,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 55,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0
+            },
+            {
+              "idx": 56,
+              "n_ok": 2,
+              "p1": 0.5,
+              "p4": 1.0
+            },
+            {
+              "idx": 57,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 58,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 59,
+              "n_ok": 4,
+              "p1": 1.0,
+              "p4": 1.0
+            },
+            {
+              "idx": 60,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 61,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 62,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            },
+            {
+              "idx": 63,
+              "n_ok": 0,
+              "p1": 0.0,
+              "p4": 0.0
+            }
+          ]
+        }
+      }
+    }
+  },
+  "paired_stats": {
+    "AsymHybrid_FullHybrid_Full_4B_vs_Round0_Baseline": {
+      "mbpp80": {
+        "p1_wx_p": 0.01363,
+        "p4_wins": 8,
+        "p4_losses": 6,
+        "p4_mcn_p": 0.39526,
+        "uniq_ast_wx_p": 0.90764
+      },
+      "humaneval80": {
+        "p1_wx_p": 0.854,
+        "p4_wins": 0,
+        "p4_losses": 3,
+        "p4_mcn_p": 1.0,
+        "uniq_ast_wx_p": 0.99962
+      },
+      "combined160": {
+        "p1_wx_p": 0.06996,
+        "p4_wins": 8,
+        "p4_losses": 9,
+        "p4_mcn_p": 0.68547,
+        "uniq_ast_wx_p": 0.99829
+      },
+      "gsm8k64": {
+        "p1_wx_p": 0.71875,
+        "p4_wins": 3,
+        "p4_losses": 2,
+        "p4_mcn_p": 0.5,
+        "uniq_ast_wx_p": 1.0
+      }
+    },
+    "AsymHybrid_FullHybrid_Full_4B_vs_Standard_GRPO_FullAttnOnly_4B": {
+      "mbpp80": {
+        "p1_wx_p": 0.67006,
+        "p4_wins": 5,
+        "p4_losses": 9,
+        "p4_mcn_p": 0.91022,
+        "uniq_ast_wx_p": 0.98301
+      },
+      "humaneval80": {
+        "p1_wx_p": 0.9558,
+        "p4_wins": 1,
+        "p4_losses": 7,
+        "p4_mcn_p": 0.99609,
+        "uniq_ast_wx_p": 0.99797
+      },
+      "combined160": {
+        "p1_wx_p": 0.90714,
+        "p4_wins": 6,
+        "p4_losses": 16,
+        "p4_mcn_p": 0.99155,
+        "uniq_ast_wx_p": 0.99969
+      },
+      "gsm8k64": {
+        "p1_wx_p": 0.92578,
+        "p4_wins": 2,
+        "p4_losses": 3,
+        "p4_mcn_p": 0.8125,
+        "uniq_ast_wx_p": 1.0
+      }
+    },
+    "AsymHybrid_FullHybrid_Full_4B_vs_AsymHybrid_FullAttnOnly_Full_4B": {
+      "mbpp80": {
+        "p1_wx_p": 0.82491,
+        "p4_wins": 4,
+        "p4_losses": 8,
+        "p4_mcn_p": 0.927,
+        "uniq_ast_wx_p": 0.45871
+      },
+      "humaneval80": {
+        "p1_wx_p": 0.99365,
+        "p4_wins": 1,
+        "p4_losses": 6,
+        "p4_mcn_p": 0.99219,
+        "uniq_ast_wx_p": 0.8374
+      },
+      "combined160": {
+        "p1_wx_p": 0.985,
+        "p4_wins": 5,
+        "p4_losses": 14,
+        "p4_mcn_p": 0.99039,
+        "uniq_ast_wx_p": 0.65535
+      },
+      "gsm8k64": {
+        "p1_wx_p": 0.98438,
+        "p4_wins": 1,
+        "p4_losses": 3,
+        "p4_mcn_p": 0.9375,
+        "uniq_ast_wx_p": 1.0
+      }
+    },
+    "AsymHybrid_FullAttnOnly_Full_4B_vs_Round0_Baseline": {
+      "mbpp80": {
+        "p1_wx_p": 0.00176,
+        "p4_wins": 9,
+        "p4_losses": 3,
+        "p4_mcn_p": 0.073,
+        "uniq_ast_wx_p": 0.90527
+      },
+      "humaneval80": {
+        "p1_wx_p": 0.019,
+        "p4_wins": 4,
+        "p4_losses": 2,
+        "p4_mcn_p": 0.34375,
+        "uniq_ast_wx_p": 0.99349
+      },
+      "combined160": {
+        "p1_wx_p": 0.00024,
+        "p4_wins": 13,
+        "p4_losses": 5,
+        "p4_mcn_p": 0.04813,
+        "uniq_ast_wx_p": 0.99352
+      },
+      "gsm8k64": {
+        "p1_wx_p": 0.03125,
+        "p4_wins": 3,
+        "p4_losses": 0,
+        "p4_mcn_p": 0.125,
+        "uniq_ast_wx_p": 1.0
+      }
+    },
+    "AsymHybrid_FullAttnOnly_Full_4B_vs_Standard_GRPO_FullAttnOnly_4B": {
+      "mbpp80": {
+        "p1_wx_p": 0.23598,
+        "p4_wins": 6,
+        "p4_losses": 6,
+        "p4_mcn_p": 0.61279,
+        "uniq_ast_wx_p": 0.98418
+      },
+      "humaneval80": {
+        "p1_wx_p": 0.03394,
+        "p4_wins": 2,
+        "p4_losses": 3,
+        "p4_mcn_p": 0.8125,
+        "uniq_ast_wx_p": 0.99664
+      },
+      "combined160": {
+        "p1_wx_p": 0.04973,
+        "p4_wins": 8,
+        "p4_losses": 9,
+        "p4_mcn_p": 0.68547,
+        "uniq_ast_wx_p": 0.99945
+      },
+      "gsm8k64": {
+        "p1_wx_p": 0.375,
+        "p4_wins": 1,
+        "p4_losses": 0,
+        "p4_mcn_p": 0.5,
+        "uniq_ast_wx_p": 1.0
+      }
+    },
+    "Standard_GRPO_FullAttnOnly_4B_vs_Round0_Baseline": {
+      "mbpp80": {
+        "p1_wx_p": 0.00155,
+        "p4_wins": 10,
+        "p4_losses": 4,
+        "p4_mcn_p": 0.08978,
+        "uniq_ast_wx_p": 0.14256
+      },
+      "humaneval80": {
+        "p1_wx_p": 0.16992,
+        "p4_wins": 4,
+        "p4_losses": 1,
+        "p4_mcn_p": 0.1875,
+        "uniq_ast_wx_p": 0.5
+      },
+      "combined160": {
+        "p1_wx_p": 0.00081,
+        "p4_wins": 14,
+        "p4_losses": 5,
+        "p4_mcn_p": 0.03178,
+        "uniq_ast_wx_p": 0.14598
+      },
+      "gsm8k64": {
+        "p1_wx_p": 0.17969,
+        "p4_wins": 3,
+        "p4_losses": 1,
+        "p4_mcn_p": 0.3125,
+        "uniq_ast_wx_p": 1.0
+      }
+    },
+    "Standard_GRPO_FullAttnOnly_4B_vs_AsymHybrid_FullAttnOnly_Full_4B": {
+      "mbpp80": {
+        "p1_wx_p": 0.76402,
+        "p4_wins": 6,
+        "p4_losses": 6,
+        "p4_mcn_p": 0.61279,
+        "uniq_ast_wx_p": 0.01582
+      },
+      "humaneval80": {
+        "p1_wx_p": 0.97461,
+        "p4_wins": 3,
+        "p4_losses": 2,
+        "p4_mcn_p": 0.5,
+        "uniq_ast_wx_p": 0.00336
+      },
+      "combined160": {
+        "p1_wx_p": 0.95027,
+        "p4_wins": 9,
+        "p4_losses": 8,
+        "p4_mcn_p": 0.5,
+        "uniq_ast_wx_p": 0.00055
+      },
+      "gsm8k64": {
+        "p1_wx_p": 0.84375,
+        "p4_wins": 0,
+        "p4_losses": 1,
+        "p4_mcn_p": 1.0,
+        "uniq_ast_wx_p": 1.0
+      }
+    }
+  },
+  "pooled_4b_2seeds": {
+    "AsymHybrid_FullAttnOnly_Full_4B_vs_Round0_Baseline": {
+      "mbpp144_2seeds": {
+        "p1_wx_p": 2e-05,
+        "p4_wins": 12,
+        "p4_losses": 3,
+        "p4_mcn_p": 0.01758,
+        "uniq_ast_wx_p": 0.93379
+      },
+      "humaneval144_2seeds": {
+        "p1_wx_p": 0.02353,
+        "p4_wins": 4,
+        "p4_losses": 2,
+        "p4_mcn_p": 0.34375,
+        "uniq_ast_wx_p": 0.99916
+      },
+      "combined288_2seeds": {
+        "p1_wx_p": 0.0,
+        "p4_wins": 16,
+        "p4_losses": 5,
+        "p4_mcn_p": 0.0133,
+        "uniq_ast_wx_p": 0.99872
+      },
+      "gsm8k88_2seeds": {
+        "p1_wx_p": 0.00391,
+        "p4_wins": 4,
+        "p4_losses": 0,
+        "p4_mcn_p": 0.0625,
+        "uniq_ast_wx_p": 1.0
+      }
+    },
+    "AsymHybrid_FullAttnOnly_Full_4B_vs_Standard_GRPO_FullAttnOnly_4B": {
+      "mbpp144_2seeds": {
+        "p1_wx_p": 0.13871,
+        "p4_wins": 9,
+        "p4_losses": 7,
+        "p4_mcn_p": 0.40181,
+        "uniq_ast_wx_p": 0.99932
+      },
+      "humaneval144_2seeds": {
+        "p1_wx_p": 0.00486,
+        "p4_wins": 2,
+        "p4_losses": 3,
+        "p4_mcn_p": 0.8125,
+        "uniq_ast_wx_p": 0.99883
+      },
+      "combined288_2seeds": {
+        "p1_wx_p": 0.0084,
+        "p4_wins": 11,
+        "p4_losses": 10,
+        "p4_mcn_p": 0.5,
+        "uniq_ast_wx_p": 0.99999
+      },
+      "gsm8k88_2seeds": {
+        "p1_wx_p": 0.04297,
+        "p4_wins": 3,
+        "p4_losses": 0,
+        "p4_mcn_p": 0.125,
+        "uniq_ast_wx_p": 1.0
+      }
+    },
+    "Standard_GRPO_FullAttnOnly_4B_vs_Round0_Baseline": {
+      "mbpp144_2seeds": {
+        "p1_wx_p": 1e-05,
+        "p4_wins": 12,
+        "p4_losses": 5,
+        "p4_mcn_p": 0.07173,
+        "uniq_ast_wx_p": 0.02292
+      },
+      "humaneval144_2seeds": {
+        "p1_wx_p": 0.59302,
+        "p4_wins": 4,
+        "p4_losses": 1,
+        "p4_mcn_p": 0.1875,
+        "uniq_ast_wx_p": 0.5
+      },
+      "combined288_2seeds": {
+        "p1_wx_p": 9e-05,
+        "p4_wins": 16,
+        "p4_losses": 6,
+        "p4_mcn_p": 0.02624,
+        "uniq_ast_wx_p": 0.03849
+      },
+      "gsm8k88_2seeds": {
+        "p1_wx_p": 0.4209,
+        "p4_wins": 4,
+        "p4_losses": 3,
+        "p4_mcn_p": 0.5,
+        "uniq_ast_wx_p": 1.0
+      }
+    }
+  }
+}

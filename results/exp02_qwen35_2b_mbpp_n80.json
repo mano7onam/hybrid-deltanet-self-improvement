@@ -1,0 +1,8252 @@
+{
+  "model_id": "Qwen/Qwen3.5-2B",
+  "summary": {
+    "Standard_Retry_Greedy": {
+      "n_tasks": 80,
+      "r1_pass": 35,
+      "r2_pass": 28,
+      "pass_at_2_pct": 43.75,
+      "repaired_count": 0,
+      "repair_rate_pct": 0.0,
+      "valid_novel_strategies": 12,
+      "valid_novel_rate_pct": 34.29,
+      "mean_ast_dist_r1_solved": 0.1409
+    },
+    "Standard_Retry_Temp08": {
+      "n_tasks": 80,
+      "r1_pass": 35,
+      "r2_pass": 26,
+      "pass_at_2_pct": 46.25,
+      "repaired_count": 2,
+      "repair_rate_pct": 4.44,
+      "valid_novel_strategies": 15,
+      "valid_novel_rate_pct": 42.86,
+      "mean_ast_dist_r1_solved": 0.172
+    },
+    "Indep_Sample_Temp08": {
+      "n_tasks": 80,
+      "r1_pass": 35,
+      "r2_pass": 28,
+      "pass_at_2_pct": 51.25,
+      "repaired_count": 6,
+      "repair_rate_pct": 13.33,
+      "valid_novel_strategies": 8,
+      "valid_novel_rate_pct": 22.86,
+      "mean_ast_dist_r1_solved": 0.0702
+    },
+    "Wipe_FullAttn_Only": {
+      "n_tasks": 80,
+      "r1_pass": 35,
+      "r2_pass": 33,
+      "pass_at_2_pct": 47.5,
+      "repaired_count": 3,
+      "repair_rate_pct": 6.67,
+      "valid_novel_strategies": 15,
+      "valid_novel_rate_pct": 42.86,
+      "mean_ast_dist_r1_solved": 0.1532
+    },
+    "Wipe_DeltaNet_Only": {
+      "n_tasks": 80,
+      "r1_pass": 35,
+      "r2_pass": 30,
+      "pass_at_2_pct": 43.75,
+      "repaired_count": 0,
+      "repair_rate_pct": 0.0,
+      "valid_novel_strategies": 16,
+      "valid_novel_rate_pct": 45.71,
+      "mean_ast_dist_r1_solved": 0.1532
+    },
+    "DeltaReinforce_Pos_0.60": {
+      "n_tasks": 80,
+      "r1_pass": 35,
+      "r2_pass": 31,
+      "pass_at_2_pct": 43.75,
+      "repaired_count": 0,
+      "repair_rate_pct": 0.0,
+      "valid_novel_strategies": 14,
+      "valid_novel_rate_pct": 40.0,
+      "mean_ast_dist_r1_solved": 0.1528
+    },
+    "Random_Noise_Matched_0.60": {
+      "n_tasks": 80,
+      "r1_pass": 35,
+      "r2_pass": 16,
+      "pass_at_2_pct": 46.25,
+      "repaired_count": 2,
+      "repair_rate_pct": 4.44,
+      "valid_novel_strategies": 6,
+      "valid_novel_rate_pct": 17.14,
+      "mean_ast_dist_r1_solved": 0.0341
+    },
+    "DeltaRepel_Full_0.35": {
+      "n_tasks": 80,
+      "r1_pass": 35,
+      "r2_pass": 29,
+      "pass_at_2_pct": 43.75,
+      "repaired_count": 0,
+      "repair_rate_pct": 0.0,
+      "valid_novel_strategies": 13,
+      "valid_novel_rate_pct": 37.14,
+      "mean_ast_dist_r1_solved": 0.1331
+    },
+    "DeltaRepel_Full_0.35_T08": {
+      "n_tasks": 80,
+      "r1_pass": 35,
+      "r2_pass": 22,
+      "pass_at_2_pct": 46.25,
+      "repaired_count": 2,
+      "repair_rate_pct": 4.44,
+      "valid_novel_strategies": 14,
+      "valid_novel_rate_pct": 40.0,
+      "mean_ast_dist_r1_solved": 0.1359
+    },
+    "DeltaRepel_SinkProt_0.60": {
+      "n_tasks": 80,
+      "r1_pass": 35,
+      "r2_pass": 28,
+      "pass_at_2_pct": 43.75,
+      "repaired_count": 0,
+      "repair_rate_pct": 0.0,
+      "valid_novel_strategies": 13,
+      "valid_novel_rate_pct": 37.14,
+      "mean_ast_dist_r1_solved": 0.1323
+    },
+    "DeltaRepel_SinkProt_0.60_T08": {
+      "n_tasks": 80,
+      "r1_pass": 35,
+      "r2_pass": 23,
+      "pass_at_2_pct": 47.5,
+      "repaired_count": 3,
+      "repair_rate_pct": 6.67,
+      "valid_novel_strategies": 14,
+      "valid_novel_rate_pct": 40.0,
+      "mean_ast_dist_r1_solved": 0.1234
+    }
+  },
+  "paired_tests": {
+    "DeltaRepel_SinkProt_0.60_vs_Standard_Retry_Greedy": {
+      "novel_wins": 4,
+      "novel_losses": 3,
+      "mcnemar_p_greater": 0.5,
+      "wilcoxon_ast_p_greater": 0.51709
+    },
+    "DeltaRepel_SinkProt_0.60_vs_Standard_Retry_Temp08": {
+      "novel_wins": 3,
+      "novel_losses": 5,
+      "mcnemar_p_greater": 0.85547,
+      "wilcoxon_ast_p_greater": 0.91232
+    },
+    "DeltaRepel_SinkProt_0.60_vs_Indep_Sample_Temp08": {
+      "novel_wins": 10,
+      "novel_losses": 5,
+      "mcnemar_p_greater": 0.15088,
+      "wilcoxon_ast_p_greater": 0.07234
+    },
+    "DeltaRepel_SinkProt_0.60_vs_Wipe_FullAttn_Only": {
+      "novel_wins": 5,
+      "novel_losses": 7,
+      "mcnemar_p_greater": 0.80615,
+      "wilcoxon_ast_p_greater": 0.55003
+    },
+    "DeltaRepel_SinkProt_0.60_vs_DeltaReinforce_Pos_0.60": {
+      "novel_wins": 2,
+      "novel_losses": 3,
+      "mcnemar_p_greater": 0.8125,
+      "wilcoxon_ast_p_greater": 0.57495
+    },
+    "DeltaRepel_SinkProt_0.60_vs_Random_Noise_Matched_0.60": {
+      "novel_wins": 10,
+      "novel_losses": 3,
+      "mcnemar_p_greater": 0.04614,
+      "wilcoxon_ast_p_greater": 0.00097
+    },
+    "DeltaRepel_SinkProt_0.60_T08_vs_Standard_Retry_Greedy": {
+      "novel_wins": 7,
+      "novel_losses": 5,
+      "mcnemar_p_greater": 0.38721,
+      "wilcoxon_ast_p_greater": 0.53386
+    },
+    "DeltaRepel_SinkProt_0.60_T08_vs_Standard_Retry_Temp08": {
+      "novel_wins": 6,
+      "novel_losses": 7,
+      "mcnemar_p_greater": 0.70947,
+      "wilcoxon_ast_p_greater": 0.94313
+    },
+    "DeltaRepel_SinkProt_0.60_T08_vs_Indep_Sample_Temp08": {
+      "novel_wins": 12,
+      "novel_losses": 6,
+      "mcnemar_p_greater": 0.11894,
+      "wilcoxon_ast_p_greater": 0.10808
+    },
+    "DeltaRepel_SinkProt_0.60_T08_vs_Wipe_FullAttn_Only": {
+      "novel_wins": 8,
+      "novel_losses": 9,
+      "mcnemar_p_greater": 0.68547,
+      "wilcoxon_ast_p_greater": 0.47205
+    },
+    "DeltaRepel_SinkProt_0.60_T08_vs_DeltaReinforce_Pos_0.60": {
+      "novel_wins": 6,
+      "novel_losses": 6,
+      "mcnemar_p_greater": 0.61279,
+      "wilcoxon_ast_p_greater": 0.60065
+    },
+    "DeltaRepel_SinkProt_0.60_T08_vs_Random_Noise_Matched_0.60": {
+      "novel_wins": 11,
+      "novel_losses": 3,
+      "mcnemar_p_greater": 0.02869,
+      "wilcoxon_ast_p_greater": 0.00467
+    },
+    "DeltaRepel_Full_0.35_vs_Standard_Retry_Greedy": {
+      "novel_wins": 3,
+      "novel_losses": 2,
+      "mcnemar_p_greater": 0.5,
+      "wilcoxon_ast_p_greater": 0.45508
+    },
+    "DeltaRepel_Full_0.35_vs_Standard_Retry_Temp08": {
+      "novel_wins": 3,
+      "novel_losses": 5,
+      "mcnemar_p_greater": 0.85547,
+      "wilcoxon_ast_p_greater": 0.91063
+    },
+    "DeltaRepel_Full_0.35_vs_Indep_Sample_Temp08": {
+      "novel_wins": 11,
+      "novel_losses": 6,
+      "mcnemar_p_greater": 0.16615,
+      "wilcoxon_ast_p_greater": 0.06636
+    },
+    "DeltaRepel_Full_0.35_vs_Wipe_FullAttn_Only": {
+      "novel_wins": 5,
+      "novel_losses": 7,
+      "mcnemar_p_greater": 0.80615,
+      "wilcoxon_ast_p_greater": 0.59121
+    },
+    "DeltaRepel_Full_0.35_vs_DeltaReinforce_Pos_0.60": {
+      "novel_wins": 2,
+      "novel_losses": 3,
+      "mcnemar_p_greater": 0.8125,
+      "wilcoxon_ast_p_greater": 0.58447
+    },
+    "DeltaRepel_Full_0.35_vs_Random_Noise_Matched_0.60": {
+      "novel_wins": 11,
+      "novel_losses": 4,
+      "mcnemar_p_greater": 0.05923,
+      "wilcoxon_ast_p_greater": 0.00385
+    },
+    "DeltaRepel_Full_0.35_T08_vs_Standard_Retry_Greedy": {
+      "novel_wins": 7,
+      "novel_losses": 5,
+      "mcnemar_p_greater": 0.38721,
+      "wilcoxon_ast_p_greater": 0.39913
+    },
+    "DeltaRepel_Full_0.35_T08_vs_Standard_Retry_Temp08": {
+      "novel_wins": 5,
+      "novel_losses": 6,
+      "mcnemar_p_greater": 0.72559,
+      "wilcoxon_ast_p_greater": 0.86054
+    },
+    "DeltaRepel_Full_0.35_T08_vs_Indep_Sample_Temp08": {
+      "novel_wins": 11,
+      "novel_losses": 5,
+      "mcnemar_p_greater": 0.10506,
+      "wilcoxon_ast_p_greater": 0.06636
+    },
+    "DeltaRepel_Full_0.35_T08_vs_Wipe_FullAttn_Only": {
+      "novel_wins": 8,
+      "novel_losses": 9,
+      "mcnemar_p_greater": 0.68547,
+      "wilcoxon_ast_p_greater": 0.4014
+    },
+    "DeltaRepel_Full_0.35_T08_vs_DeltaReinforce_Pos_0.60": {
+      "novel_wins": 5,
+      "novel_losses": 5,
+      "mcnemar_p_greater": 0.62305,
+      "wilcoxon_ast_p_greater": 0.38301
+    },
+    "DeltaRepel_Full_0.35_T08_vs_Random_Noise_Matched_0.60": {
+      "novel_wins": 10,
+      "novel_losses": 2,
+      "mcnemar_p_greater": 0.01929,
+      "wilcoxon_ast_p_greater": 0.00076
+    },
+    "Wipe_DeltaNet_Only_vs_Standard_Retry_Greedy": {
+      "novel_wins": 4,
+      "novel_losses": 0,
+      "mcnemar_p_greater": 0.0625,
+      "wilcoxon_ast_p_greater": 0.09766
+    },
+    "Wipe_DeltaNet_Only_vs_Standard_Retry_Temp08": {
+      "novel_wins": 5,
+      "novel_losses": 4,
+      "mcnemar_p_greater": 0.5,
+      "wilcoxon_ast_p_greater": 0.75307
+    },
+    "Wipe_DeltaNet_Only_vs_Indep_Sample_Temp08": {
+      "novel_wins": 12,
+      "novel_losses": 4,
+      "mcnemar_p_greater": 0.03841,
+      "wilcoxon_ast_p_greater": 0.03507
+    },
+    "Wipe_DeltaNet_Only_vs_Wipe_FullAttn_Only": {
+      "novel_wins": 5,
+      "novel_losses": 4,
+      "mcnemar_p_greater": 0.5,
+      "wilcoxon_ast_p_greater": 0.41045
+    },
+    "Wipe_DeltaNet_Only_vs_DeltaReinforce_Pos_0.60": {
+      "novel_wins": 2,
+      "novel_losses": 0,
+      "mcnemar_p_greater": 0.25,
+      "wilcoxon_ast_p_greater": 0.46875
+    },
+    "Wipe_DeltaNet_Only_vs_Random_Noise_Matched_0.60": {
+      "novel_wins": 13,
+      "novel_losses": 3,
+      "mcnemar_p_greater": 0.01064,
+      "wilcoxon_ast_p_greater": 0.00048
+    }
+  },
+  "per_mode_items": {
+    "Standard_Retry_Greedy": [
+      {
+        "task_id": 11,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 12,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 14,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 16,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 17,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 18,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 19,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.441
+      },
+      {
+        "task_id": 20,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 56,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 57,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 58,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0406
+      },
+      {
+        "task_id": 59,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 61,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 62,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.4024
+      },
+      {
+        "task_id": 63,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 64,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 65,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 66,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.4523
+      },
+      {
+        "task_id": 67,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 68,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 69,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 70,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.1252
+      },
+      {
+        "task_id": 71,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 72,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 74,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 75,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.2441
+      },
+      {
+        "task_id": 77,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 79,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 80,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 82,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 83,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 84,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 85,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 86,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 87,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 88,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.5918
+      },
+      {
+        "task_id": 89,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 90,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.2254
+      },
+      {
+        "task_id": 91,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 92,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 93,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 94,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.0898
+      },
+      {
+        "task_id": 95,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 96,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 97,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 98,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 99,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 100,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 101,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 102,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 103,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 104,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 105,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 106,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 108,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 109,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 111,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 113,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 115,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 116,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.7278
+      },
+      {
+        "task_id": 117,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 118,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.6559
+      },
+      {
+        "task_id": 119,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 120,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 123,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 124,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 125,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 126,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 127,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.4836
+      },
+      {
+        "task_id": 128,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 129,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 130,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 131,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 132,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 133,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.4523
+      },
+      {
+        "task_id": 135,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 137,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 138,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 139,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 140,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      }
+    ],
+    "Standard_Retry_Temp08": [
+      {
+        "task_id": 11,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 12,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 14,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 16,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 17,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.134
+      },
+      {
+        "task_id": 18,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.3239
+      },
+      {
+        "task_id": 19,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.441
+      },
+      {
+        "task_id": 20,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 56,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 57,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 58,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 59,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 61,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 62,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.5337
+      },
+      {
+        "task_id": 63,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 64,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 65,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 66,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.5528
+      },
+      {
+        "task_id": 67,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 68,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 69,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 70,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.1453
+      },
+      {
+        "task_id": 71,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 72,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 74,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 75,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.6142
+      },
+      {
+        "task_id": 77,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.2362
+      },
+      {
+        "task_id": 79,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 80,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 82,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 83,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 84,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 85,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 86,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 87,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 88,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.6985
+      },
+      {
+        "task_id": 89,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 90,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.2254
+      },
+      {
+        "task_id": 91,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 92,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 93,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.4226
+      },
+      {
+        "task_id": 94,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.1959
+      },
+      {
+        "task_id": 95,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 96,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 97,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 98,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 99,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.3864
+      },
+      {
+        "task_id": 100,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 101,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 102,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 103,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 104,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 105,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 106,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 108,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 109,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 111,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 113,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 115,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 116,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 117,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 118,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.6559
+      },
+      {
+        "task_id": 119,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 120,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0309
+      },
+      {
+        "task_id": 123,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 124,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 125,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 126,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 127,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 128,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 129,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 130,
+        "r1_pass": 0,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 1,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 131,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 132,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.4226
+      },
+      {
+        "task_id": 133,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 135,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 137,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 138,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 139,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 140,
+        "r1_pass": 0,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 1,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      }
+    ],
+    "Indep_Sample_Temp08": [
+      {
+        "task_id": 11,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 12,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 14,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 16,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 17,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 18,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 19,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 20,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 56,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 57,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 58,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.2462
+      },
+      {
+        "task_id": 59,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 61,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 62,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.1548
+      },
+      {
+        "task_id": 63,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 64,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 65,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.3604
+      },
+      {
+        "task_id": 66,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 67,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 68,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 69,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 70,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.116
+      },
+      {
+        "task_id": 71,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 72,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 74,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 75,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 77,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 79,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 80,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 82,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 83,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 84,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 85,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 86,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 87,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 88,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 89,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 90,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 91,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 92,
+        "r1_pass": 0,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 1,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 93,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.4226
+      },
+      {
+        "task_id": 94,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 95,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 96,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 97,
+        "r1_pass": 0,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 1,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 98,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 99,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 100,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 101,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.2302
+      },
+      {
+        "task_id": 102,
+        "r1_pass": 0,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 1,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 103,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 104,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 105,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 106,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 108,
+        "r1_pass": 0,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 1,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 109,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 111,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 113,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.7583
+      },
+      {
+        "task_id": 115,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 116,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 117,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 118,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 119,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 120,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 123,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 124,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 125,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 126,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 127,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 128,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 129,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 130,
+        "r1_pass": 0,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 1,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 131,
+        "r1_pass": 0,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 1,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 132,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 133,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 135,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.1679
+      },
+      {
+        "task_id": 137,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 138,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 139,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 140,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      }
+    ],
+    "Wipe_FullAttn_Only": [
+      {
+        "task_id": 11,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 12,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.0703
+      },
+      {
+        "task_id": 14,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 16,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 17,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 18,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 19,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 20,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 56,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 57,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 58,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 59,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 61,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 62,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 63,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 64,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 65,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 66,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.4523
+      },
+      {
+        "task_id": 67,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 68,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 69,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 70,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.1563
+      },
+      {
+        "task_id": 71,
+        "r1_pass": 0,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 1,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 72,
+        "r1_pass": 0,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 1,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 74,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 75,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.2441
+      },
+      {
+        "task_id": 77,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 79,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 80,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0318
+      },
+      {
+        "task_id": 82,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 83,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 84,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 85,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 86,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.1319
+      },
+      {
+        "task_id": 87,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 88,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.5918
+      },
+      {
+        "task_id": 89,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 90,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 91,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 92,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 93,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0257
+      },
+      {
+        "task_id": 94,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.0898
+      },
+      {
+        "task_id": 95,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 96,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0439
+      },
+      {
+        "task_id": 97,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 98,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 99,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.1176
+      },
+      {
+        "task_id": 100,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 101,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.2726
+      },
+      {
+        "task_id": 102,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 103,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 104,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 105,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 106,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 108,
+        "r1_pass": 0,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 1,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 109,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 111,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 113,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.3518
+      },
+      {
+        "task_id": 115,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 116,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.7278
+      },
+      {
+        "task_id": 117,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.7892
+      },
+      {
+        "task_id": 118,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.25
+      },
+      {
+        "task_id": 119,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 120,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 123,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 124,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 125,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 126,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 127,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.5636
+      },
+      {
+        "task_id": 128,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 129,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 130,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 131,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 132,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 133,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.4523
+      },
+      {
+        "task_id": 135,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 137,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 138,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 139,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 140,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      }
+    ],
+    "Wipe_DeltaNet_Only": [
+      {
+        "task_id": 11,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 12,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 14,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 16,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 17,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 18,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.0871
+      },
+      {
+        "task_id": 19,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.441
+      },
+      {
+        "task_id": 20,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 56,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 57,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 58,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.1727
+      },
+      {
+        "task_id": 59,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 61,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 62,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.4024
+      },
+      {
+        "task_id": 63,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 64,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 65,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 66,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.5528
+      },
+      {
+        "task_id": 67,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 68,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 69,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 70,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.1448
+      },
+      {
+        "task_id": 71,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 72,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 74,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 75,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.2441
+      },
+      {
+        "task_id": 77,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 79,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 80,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 82,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 83,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 84,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 85,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 86,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 87,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 88,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.5918
+      },
+      {
+        "task_id": 89,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 90,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.2254
+      },
+      {
+        "task_id": 91,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 92,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 93,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 94,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.0898
+      },
+      {
+        "task_id": 95,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 96,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0439
+      },
+      {
+        "task_id": 97,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 98,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 99,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.1176
+      },
+      {
+        "task_id": 100,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 101,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 102,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 103,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 104,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 105,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 106,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 108,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 109,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 111,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 113,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.4808
+      },
+      {
+        "task_id": 115,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 116,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.7278
+      },
+      {
+        "task_id": 117,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 118,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.1056
+      },
+      {
+        "task_id": 119,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 120,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 123,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 124,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 125,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 126,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 127,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.4836
+      },
+      {
+        "task_id": 128,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 129,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 130,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 131,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 132,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 133,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.4523
+      },
+      {
+        "task_id": 135,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 137,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 138,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 139,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 140,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      }
+    ],
+    "DeltaReinforce_Pos_0.60": [
+      {
+        "task_id": 11,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 12,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 14,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 16,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 17,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 18,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 19,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.441
+      },
+      {
+        "task_id": 20,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 56,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 57,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 58,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0406
+      },
+      {
+        "task_id": 59,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 61,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 62,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.4024
+      },
+      {
+        "task_id": 63,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 64,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 65,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 66,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.5528
+      },
+      {
+        "task_id": 67,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 68,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 69,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 70,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.1252
+      },
+      {
+        "task_id": 71,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 72,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 74,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 75,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.2441
+      },
+      {
+        "task_id": 77,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 79,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 80,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 82,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 83,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 84,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 85,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 86,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 87,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 88,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.6838
+      },
+      {
+        "task_id": 89,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 90,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.2254
+      },
+      {
+        "task_id": 91,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 92,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 93,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 94,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.0898
+      },
+      {
+        "task_id": 95,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 96,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 97,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 98,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 99,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.1176
+      },
+      {
+        "task_id": 100,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 101,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 102,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 103,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 104,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 105,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 106,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 108,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 109,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 111,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 113,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.4949
+      },
+      {
+        "task_id": 115,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 116,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.7278
+      },
+      {
+        "task_id": 117,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 118,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.1056
+      },
+      {
+        "task_id": 119,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 120,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 123,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 124,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 125,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 126,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 127,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.4836
+      },
+      {
+        "task_id": 128,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 129,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 130,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 131,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 132,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 133,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.6127
+      },
+      {
+        "task_id": 135,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 137,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 138,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 139,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 140,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      }
+    ],
+    "Random_Noise_Matched_0.60": [
+      {
+        "task_id": 11,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 12,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 14,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.0801
+      },
+      {
+        "task_id": 16,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 17,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 18,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 19,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 20,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 56,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 57,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 58,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 59,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 61,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 62,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 63,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 64,
+        "r1_pass": 0,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 1,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 65,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 66,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 67,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 68,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 69,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 70,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 71,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 72,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 74,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 75,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 77,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 79,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 80,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 82,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.0955
+      },
+      {
+        "task_id": 83,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 84,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 85,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 86,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 87,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 88,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.3292
+      },
+      {
+        "task_id": 89,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 90,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 91,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 92,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 93,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 94,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 95,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 96,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 97,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 98,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 99,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 100,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 101,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 102,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 103,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 104,
+        "r1_pass": 0,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 1,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 105,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 106,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 108,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 109,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 111,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 113,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.4331
+      },
+      {
+        "task_id": 115,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 116,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 117,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 118,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.1056
+      },
+      {
+        "task_id": 119,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 120,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 123,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 124,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 125,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 126,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 127,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 128,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 129,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 130,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 131,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 132,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 133,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 135,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.1496
+      },
+      {
+        "task_id": 137,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 138,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 139,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 140,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      }
+    ],
+    "DeltaRepel_Full_0.35": [
+      {
+        "task_id": 11,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 12,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 14,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 16,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 17,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 18,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.2697
+      },
+      {
+        "task_id": 19,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.441
+      },
+      {
+        "task_id": 20,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 56,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 57,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 58,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.1727
+      },
+      {
+        "task_id": 59,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 61,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 62,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.4024
+      },
+      {
+        "task_id": 63,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 64,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 65,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 66,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.5528
+      },
+      {
+        "task_id": 67,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 68,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 69,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 70,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 71,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 72,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 74,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 75,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.2441
+      },
+      {
+        "task_id": 77,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 79,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 80,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 82,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 83,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 84,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 85,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 86,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 87,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 88,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.5918
+      },
+      {
+        "task_id": 89,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 90,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.2254
+      },
+      {
+        "task_id": 91,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 92,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 93,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 94,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.0898
+      },
+      {
+        "task_id": 95,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 96,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0439
+      },
+      {
+        "task_id": 97,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 98,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 99,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.3864
+      },
+      {
+        "task_id": 100,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 101,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 102,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 103,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 104,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 105,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 106,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 108,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 109,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 111,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 113,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 115,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 116,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 117,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 118,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.25
+      },
+      {
+        "task_id": 119,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 120,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 123,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 124,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 125,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 126,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 127,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.5377
+      },
+      {
+        "task_id": 128,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 129,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 130,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 131,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 132,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 133,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.4523
+      },
+      {
+        "task_id": 135,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 137,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 138,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 139,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 140,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      }
+    ],
+    "DeltaRepel_Full_0.35_T08": [
+      {
+        "task_id": 11,
+        "r1_pass": 0,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 1,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 12,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 14,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.176
+      },
+      {
+        "task_id": 16,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 17,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 18,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 19,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.441
+      },
+      {
+        "task_id": 20,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 56,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 57,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 58,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.1876
+      },
+      {
+        "task_id": 59,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 61,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 62,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.2254
+      },
+      {
+        "task_id": 63,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 64,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 65,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 66,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.4836
+      },
+      {
+        "task_id": 67,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 68,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 69,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 70,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 71,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 72,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 74,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 75,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.5807
+      },
+      {
+        "task_id": 77,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.1982
+      },
+      {
+        "task_id": 79,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 80,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 82,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0021
+      },
+      {
+        "task_id": 83,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 84,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 85,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 86,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 87,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 88,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.6838
+      },
+      {
+        "task_id": 89,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 90,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.4647
+      },
+      {
+        "task_id": 91,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 92,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 93,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 94,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 95,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 96,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 97,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 98,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 99,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.4166
+      },
+      {
+        "task_id": 100,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 101,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 102,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 103,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 104,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 105,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 106,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 108,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 109,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 111,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 113,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.4331
+      },
+      {
+        "task_id": 115,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 116,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 117,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 118,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.25
+      },
+      {
+        "task_id": 119,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 120,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.1389
+      },
+      {
+        "task_id": 123,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 124,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 125,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 126,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 127,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 128,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 129,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 130,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 131,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 132,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 133,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 135,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 137,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 138,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 139,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.0742
+      },
+      {
+        "task_id": 140,
+        "r1_pass": 0,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 1,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      }
+    ],
+    "DeltaRepel_SinkProt_0.60": [
+      {
+        "task_id": 11,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 12,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 14,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 16,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 17,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 18,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.2697
+      },
+      {
+        "task_id": 19,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.441
+      },
+      {
+        "task_id": 20,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 56,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 57,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 58,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.1727
+      },
+      {
+        "task_id": 59,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 61,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 62,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.4024
+      },
+      {
+        "task_id": 63,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 64,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 65,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 66,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.5528
+      },
+      {
+        "task_id": 67,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 68,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 69,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 70,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 71,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 72,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 74,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 75,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.2441
+      },
+      {
+        "task_id": 77,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 79,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 80,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 82,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 83,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 84,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 85,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 86,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 87,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 88,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.5918
+      },
+      {
+        "task_id": 89,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 90,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.2254
+      },
+      {
+        "task_id": 91,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 92,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 93,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0257
+      },
+      {
+        "task_id": 94,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.0898
+      },
+      {
+        "task_id": 95,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 96,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0439
+      },
+      {
+        "task_id": 97,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 98,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 99,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.3864
+      },
+      {
+        "task_id": 100,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 101,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 102,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 103,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 104,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 105,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 106,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 108,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 109,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 111,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 113,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.4808
+      },
+      {
+        "task_id": 115,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 116,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 117,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 118,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.25
+      },
+      {
+        "task_id": 119,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 120,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 123,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 124,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 125,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 126,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 127,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 128,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 129,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 130,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 131,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 132,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 133,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.4523
+      },
+      {
+        "task_id": 135,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 137,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 138,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 139,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 140,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      }
+    ],
+    "DeltaRepel_SinkProt_0.60_T08": [
+      {
+        "task_id": 11,
+        "r1_pass": 0,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 1,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 12,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 14,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 16,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 17,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 18,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 19,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.441
+      },
+      {
+        "task_id": 20,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 56,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 57,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.1548
+      },
+      {
+        "task_id": 58,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.1876
+      },
+      {
+        "task_id": 59,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 61,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 62,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.2254
+      },
+      {
+        "task_id": 63,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 64,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 65,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 66,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.4836
+      },
+      {
+        "task_id": 67,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 68,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 69,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 70,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 71,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 72,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 74,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 75,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.3764
+      },
+      {
+        "task_id": 77,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.2174
+      },
+      {
+        "task_id": 79,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 80,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 82,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.0859
+      },
+      {
+        "task_id": 83,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 84,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 85,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 86,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 87,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 88,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.6838
+      },
+      {
+        "task_id": 89,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 90,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 91,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 92,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 93,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 94,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 95,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 96,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.1573
+      },
+      {
+        "task_id": 97,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 98,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 99,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.4166
+      },
+      {
+        "task_id": 100,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 101,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 102,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 103,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 104,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 105,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 106,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 108,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 109,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 111,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 113,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 115,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 116,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 117,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 118,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.25
+      },
+      {
+        "task_id": 119,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 120,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 123,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 124,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 125,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 126,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 127,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 128,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 129,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 130,
+        "r1_pass": 0,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 1,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 131,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 132,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 133,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.5661
+      },
+      {
+        "task_id": 135,
+        "r1_pass": 1,
+        "r2_pass": 0,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 137,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 138,
+        "r1_pass": 0,
+        "r2_pass": 0,
+        "pass_at_2": 0,
+        "repaired": 0,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      },
+      {
+        "task_id": 139,
+        "r1_pass": 1,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 0,
+        "valid_novel_strategy": 1,
+        "ast_dist_if_both_valid": 0.0742
+      },
+      {
+        "task_id": 140,
+        "r1_pass": 0,
+        "r2_pass": 1,
+        "pass_at_2": 1,
+        "repaired": 1,
+        "valid_novel_strategy": 0,
+        "ast_dist_if_both_valid": 0.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,4382 @@
+{
+  "Qwen/Qwen3.5-2B": {
+    "model_id": "Qwen/Qwen3.5-2B",
+    "r1_pass": 49,
+    "r1_fail": 51,
+    "elapsed_sec": 1353.6,
+    "summary": {
+      "Standard_CodePlusError": {
+        "n_failures": 51,
+        "repair_at_1_pct": 6.37,
+        "repair_at_4_pct": 13.73,
+        "mean_ast_escape_from_broken": 0.0234
+      },
+      "CodeOnly_NoError": {
+        "n_failures": 51,
+        "repair_at_1_pct": 1.96,
+        "repair_at_4_pct": 7.84,
+        "mean_ast_escape_from_broken": 0.04
+      },
+      "Blind_Indep_Resample": {
+        "n_failures": 51,
+        "repair_at_1_pct": 10.29,
+        "repair_at_4_pct": 27.45,
+        "mean_ast_escape_from_broken": 0.0844
+      },
+      "Wipe_FullAttn_Keep_DN_And_Error": {
+        "n_failures": 51,
+        "repair_at_1_pct": 13.73,
+        "repair_at_4_pct": 31.37,
+        "mean_ast_escape_from_broken": 0.0862
+      },
+      "CodeFree_ErrorOnly": {
+        "n_failures": 51,
+        "repair_at_1_pct": 12.75,
+        "repair_at_4_pct": 27.45,
+        "mean_ast_escape_from_broken": 0.1026
+      },
+      "SelfDiagnose_Then_CleanReset": {
+        "n_failures": 51,
+        "repair_at_1_pct": 15.69,
+        "repair_at_4_pct": 29.41,
+        "mean_ast_escape_from_broken": 0.0758
+      }
+    },
+    "paired_tests": {
+      "CodeFree_ErrorOnly_vs_Standard_CodePlusError": {
+        "rep1_wx_p": 0.00903,
+        "rep4_wins": 8,
+        "rep4_losses": 1,
+        "rep4_mcn_p": 0.01953
+      },
+      "CodeFree_ErrorOnly_vs_Blind_Indep_Resample": {
+        "rep1_wx_p": 0.20696,
+        "rep4_wins": 4,
+        "rep4_losses": 4,
+        "rep4_mcn_p": 0.63672
+      },
+      "SelfDiagnose_Then_CleanReset_vs_Standard_CodePlusError": {
+        "rep1_wx_p": 0.00423,
+        "rep4_wins": 10,
+        "rep4_losses": 2,
+        "rep4_mcn_p": 0.01929
+      },
+      "SelfDiagnose_Then_CleanReset_vs_Blind_Indep_Resample": {
+        "rep1_wx_p": 0.05773,
+        "rep4_wins": 5,
+        "rep4_losses": 4,
+        "rep4_mcn_p": 0.5
+      },
+      "Wipe_FullAttn_Keep_DN_And_Error_vs_Standard_CodePlusError": {
+        "rep1_wx_p": 0.01874,
+        "rep4_wins": 10,
+        "rep4_losses": 1,
+        "rep4_mcn_p": 0.00586
+      },
+      "Wipe_FullAttn_Keep_DN_And_Error_vs_Blind_Indep_Resample": {
+        "rep1_wx_p": 0.07622,
+        "rep4_wins": 5,
+        "rep4_losses": 3,
+        "rep4_mcn_p": 0.36328
+      },
+      "Blind_Indep_Resample_vs_Standard_CodePlusError": {
+        "rep1_wx_p": 0.10495,
+        "rep4_wins": 9,
+        "rep4_losses": 2,
+        "rep4_mcn_p": 0.03271
+      }
+    },
+    "records": {
+      "Standard_CodePlusError": [
+        {
+          "id": "mbpp_141",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.007466666666666667
+        },
+        {
+          "id": "mbpp_143",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.339225
+        },
+        {
+          "id": "mbpp_145",
+          "kind": "mbpp",
+          "n_ok": 2,
+          "rep1": 0.5,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.023875
+        },
+        {
+          "id": "mbpp_160",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.021325
+        },
+        {
+          "id": "mbpp_165",
+          "kind": "mbpp",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_167",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0155
+        },
+        {
+          "id": "mbpp_168",
+          "kind": "mbpp",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.2113
+        },
+        {
+          "id": "mbpp_170",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_172",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0179
+        },
+        {
+          "id": "mbpp_226",
+          "kind": "mbpp",
+          "n_ok": 2,
+          "rep1": 0.5,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.061025
+        },
+        {
+          "id": "mbpp_228",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_229",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.02635
+        },
+        {
+          "id": "mbpp_233",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_235",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.040575
+        },
+        {
+          "id": "mbpp_237",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.2219
+        },
+        {
+          "id": "mbpp_238",
+          "kind": "mbpp",
+          "n_ok": 2,
+          "rep1": 0.5,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_239",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_245",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0188
+        },
+        {
+          "id": "mbpp_247",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0068000000000000005
+        },
+        {
+          "id": "mbpp_248",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.03725
+        },
+        {
+          "id": "mbpp_249",
+          "kind": "mbpp",
+          "n_ok": 4,
+          "rep1": 1.0,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0572
+        },
+        {
+          "id": "mbpp_250",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.05635
+        },
+        {
+          "id": "mbpp_251",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_259",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0324
+        },
+        {
+          "id": "mbpp_260",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/0",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/1",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/6",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/8",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/9",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/10",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/14",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/17",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/19",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/20",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/21",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/25",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/26",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/27",
+          "kind": "humaneval",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/31",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/32",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/33",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/36",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/37",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/38",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/39",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/40",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/41",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/43",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/44",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/46",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        }
+      ],
+      "CodeOnly_NoError": [
+        {
+          "id": "mbpp_141",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0091
+        },
+        {
+          "id": "mbpp_143",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.339225
+        },
+        {
+          "id": "mbpp_145",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_160",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0661
+        },
+        {
+          "id": "mbpp_165",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_167",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0155
+        },
+        {
+          "id": "mbpp_168",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.2418
+        },
+        {
+          "id": "mbpp_170",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_172",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.629225
+        },
+        {
+          "id": "mbpp_226",
+          "kind": "mbpp",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.061025
+        },
+        {
+          "id": "mbpp_228",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_229",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.134575
+        },
+        {
+          "id": "mbpp_233",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_235",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.025725
+        },
+        {
+          "id": "mbpp_237",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.221175
+        },
+        {
+          "id": "mbpp_238",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_239",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_245",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0007
+        },
+        {
+          "id": "mbpp_247",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_248",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.042175000000000004
+        },
+        {
+          "id": "mbpp_249",
+          "kind": "mbpp",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.183175
+        },
+        {
+          "id": "mbpp_250",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_251",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_259",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.07095
+        },
+        {
+          "id": "mbpp_260",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/0",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/1",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/6",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/8",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/9",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/10",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/14",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/17",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/19",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/20",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/21",
+          "kind": "humaneval",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/25",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/26",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/27",
+          "kind": "humaneval",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/31",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/32",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/33",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/36",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/37",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/38",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/39",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/40",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/41",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/43",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/44",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/46",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        }
+      ],
+      "Blind_Indep_Resample": [
+        {
+          "id": "mbpp_141",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.3215
+        },
+        {
+          "id": "mbpp_143",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.136625
+        },
+        {
+          "id": "mbpp_145",
+          "kind": "mbpp",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.3943
+        },
+        {
+          "id": "mbpp_160",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0695
+        },
+        {
+          "id": "mbpp_165",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_167",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.043300000000000005
+        },
+        {
+          "id": "mbpp_168",
+          "kind": "mbpp",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.187275
+        },
+        {
+          "id": "mbpp_170",
+          "kind": "mbpp",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.11674999999999999
+        },
+        {
+          "id": "mbpp_172",
+          "kind": "mbpp",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.552825
+        },
+        {
+          "id": "mbpp_226",
+          "kind": "mbpp",
+          "n_ok": 2,
+          "rep1": 0.5,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.17985
+        },
+        {
+          "id": "mbpp_228",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_229",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.2844
+        },
+        {
+          "id": "mbpp_233",
+          "kind": "mbpp",
+          "n_ok": 2,
+          "rep1": 0.5,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_235",
+          "kind": "mbpp",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.16529999999999997
+        },
+        {
+          "id": "mbpp_237",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.087425
+        },
+        {
+          "id": "mbpp_238",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.332575
+        },
+        {
+          "id": "mbpp_239",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.18175
+        },
+        {
+          "id": "mbpp_245",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.4362333333333333
+        },
+        {
+          "id": "mbpp_247",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.031233333333333335
+        },
+        {
+          "id": "mbpp_248",
+          "kind": "mbpp",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.317125
+        },
+        {
+          "id": "mbpp_249",
+          "kind": "mbpp",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.03125
+        },
+        {
+          "id": "mbpp_250",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.05635
+        },
+        {
+          "id": "mbpp_251",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_259",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.378625
+        },
+        {
+          "id": "mbpp_260",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/0",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/1",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/6",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/8",
+          "kind": "humaneval",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/9",
+          "kind": "humaneval",
+          "n_ok": 2,
+          "rep1": 0.5,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/10",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/14",
+          "kind": "humaneval",
+          "n_ok": 2,
+          "rep1": 0.5,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/17",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/19",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/20",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/21",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/25",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/26",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/27",
+          "kind": "humaneval",
+          "n_ok": 4,
+          "rep1": 1.0,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/31",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/32",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/33",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/36",
+          "kind": "humaneval",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/37",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/38",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/39",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/40",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/41",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/43",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/44",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/46",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        }
+      ],
+      "Wipe_FullAttn_Keep_DN_And_Error": [
+        {
+          "id": "mbpp_141",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.15283333333333335
+        },
+        {
+          "id": "mbpp_143",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.146575
+        },
+        {
+          "id": "mbpp_145",
+          "kind": "mbpp",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.19665
+        },
+        {
+          "id": "mbpp_160",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.03846666666666666
+        },
+        {
+          "id": "mbpp_165",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_167",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0264
+        },
+        {
+          "id": "mbpp_168",
+          "kind": "mbpp",
+          "n_ok": 3,
+          "rep1": 0.75,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.326725
+        },
+        {
+          "id": "mbpp_170",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.2932666666666667
+        },
+        {
+          "id": "mbpp_172",
+          "kind": "mbpp",
+          "n_ok": 2,
+          "rep1": 0.5,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.632725
+        },
+        {
+          "id": "mbpp_226",
+          "kind": "mbpp",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.08310000000000001
+        },
+        {
+          "id": "mbpp_228",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_229",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.404
+        },
+        {
+          "id": "mbpp_233",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.020025
+        },
+        {
+          "id": "mbpp_235",
+          "kind": "mbpp",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.277775
+        },
+        {
+          "id": "mbpp_237",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.11815
+        },
+        {
+          "id": "mbpp_238",
+          "kind": "mbpp",
+          "n_ok": 2,
+          "rep1": 0.5,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.19790000000000002
+        },
+        {
+          "id": "mbpp_239",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0769
+        },
+        {
+          "id": "mbpp_245",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.3755
+        },
+        {
+          "id": "mbpp_247",
+          "kind": "mbpp",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.04075
+        },
+        {
+          "id": "mbpp_248",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.27662499999999995
+        },
+        {
+          "id": "mbpp_249",
+          "kind": "mbpp",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0632
+        },
+        {
+          "id": "mbpp_250",
+          "kind": "mbpp",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.1127
+        },
+        {
+          "id": "mbpp_251",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.05635
+        },
+        {
+          "id": "mbpp_259",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.48173333333333335
+        },
+        {
+          "id": "mbpp_260",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/0",
+          "kind": "humaneval",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/1",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/6",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/8",
+          "kind": "humaneval",
+          "n_ok": 2,
+          "rep1": 0.5,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/9",
+          "kind": "humaneval",
+          "n_ok": 3,
+          "rep1": 0.75,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/10",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/14",
+          "kind": "humaneval",
+          "n_ok": 2,
+          "rep1": 0.5,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/17",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/19",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/20",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/21",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/25",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/26",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/27",
+          "kind": "humaneval",
+          "n_ok": 4,
+          "rep1": 1.0,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/31",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/32",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/33",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/36",
+          "kind": "humaneval",
+          "n_ok": 2,
+          "rep1": 0.5,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/37",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/38",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/39",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/40",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/41",
+          "kind": "humaneval",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/43",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/44",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/46",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        }
+      ],
+      "CodeFree_ErrorOnly": [
+        {
+          "id": "mbpp_141",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.2504
+        },
+        {
+          "id": "mbpp_143",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.21475
+        },
+        {
+          "id": "mbpp_145",
+          "kind": "mbpp",
+          "n_ok": 2,
+          "rep1": 0.5,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.317175
+        },
+        {
+          "id": "mbpp_160",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.09823333333333333
+        },
+        {
+          "id": "mbpp_165",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_167",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.17996666666666664
+        },
+        {
+          "id": "mbpp_168",
+          "kind": "mbpp",
+          "n_ok": 2,
+          "rep1": 0.5,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.249775
+        },
+        {
+          "id": "mbpp_170",
+          "kind": "mbpp",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.38065000000000004
+        },
+        {
+          "id": "mbpp_172",
+          "kind": "mbpp",
+          "n_ok": 2,
+          "rep1": 0.5,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.5563
+        },
+        {
+          "id": "mbpp_226",
+          "kind": "mbpp",
+          "n_ok": 4,
+          "rep1": 1.0,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.162325
+        },
+        {
+          "id": "mbpp_228",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_229",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.224575
+        },
+        {
+          "id": "mbpp_233",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.20919999999999997
+        },
+        {
+          "id": "mbpp_235",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.33745
+        },
+        {
+          "id": "mbpp_237",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.234825
+        },
+        {
+          "id": "mbpp_238",
+          "kind": "mbpp",
+          "n_ok": 2,
+          "rep1": 0.5,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.122275
+        },
+        {
+          "id": "mbpp_239",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0406
+        },
+        {
+          "id": "mbpp_245",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.30875
+        },
+        {
+          "id": "mbpp_247",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.06466666666666666
+        },
+        {
+          "id": "mbpp_248",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.18445
+        },
+        {
+          "id": "mbpp_249",
+          "kind": "mbpp",
+          "n_ok": 3,
+          "rep1": 0.75,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.40419999999999995
+        },
+        {
+          "id": "mbpp_250",
+          "kind": "mbpp",
+          "n_ok": 3,
+          "rep1": 0.75,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_251",
+          "kind": "mbpp",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.1733
+        },
+        {
+          "id": "mbpp_259",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.5202333333333334
+        },
+        {
+          "id": "mbpp_260",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/0",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/1",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/6",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/8",
+          "kind": "humaneval",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/9",
+          "kind": "humaneval",
+          "n_ok": 2,
+          "rep1": 0.5,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/10",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/14",
+          "kind": "humaneval",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/17",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/19",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/20",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/21",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/25",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/26",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/27",
+          "kind": "humaneval",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/31",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/32",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/33",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/36",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/37",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/38",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/39",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/40",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/41",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/43",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/44",
+          "kind": "humaneval",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/46",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        }
+      ],
+      "SelfDiagnose_Then_CleanReset": [
+        {
+          "id": "mbpp_141",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.07605
+        },
+        {
+          "id": "mbpp_143",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.4523
+        },
+        {
+          "id": "mbpp_145",
+          "kind": "mbpp",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.323225
+        },
+        {
+          "id": "mbpp_160",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.06773333333333333
+        },
+        {
+          "id": "mbpp_165",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_167",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.07093333333333333
+        },
+        {
+          "id": "mbpp_168",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_170",
+          "kind": "mbpp",
+          "n_ok": 3,
+          "rep1": 0.75,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.12545
+        },
+        {
+          "id": "mbpp_172",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.47233333333333327
+        },
+        {
+          "id": "mbpp_226",
+          "kind": "mbpp",
+          "n_ok": 4,
+          "rep1": 1.0,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.127575
+        },
+        {
+          "id": "mbpp_228",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_229",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.26933333333333337
+        },
+        {
+          "id": "mbpp_233",
+          "kind": "mbpp",
+          "n_ok": 2,
+          "rep1": 0.5,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_235",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0658
+        },
+        {
+          "id": "mbpp_237",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.38502499999999995
+        },
+        {
+          "id": "mbpp_238",
+          "kind": "mbpp",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.33185
+        },
+        {
+          "id": "mbpp_239",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0293
+        },
+        {
+          "id": "mbpp_245",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.029
+        },
+        {
+          "id": "mbpp_247",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.04070000000000001
+        },
+        {
+          "id": "mbpp_248",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.318075
+        },
+        {
+          "id": "mbpp_249",
+          "kind": "mbpp",
+          "n_ok": 4,
+          "rep1": 1.0,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.1142
+        },
+        {
+          "id": "mbpp_250",
+          "kind": "mbpp",
+          "n_ok": 3,
+          "rep1": 0.75,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_251",
+          "kind": "mbpp",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.2791
+        },
+        {
+          "id": "mbpp_259",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.2879333333333334
+        },
+        {
+          "id": "mbpp_260",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/0",
+          "kind": "humaneval",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/1",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/6",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/8",
+          "kind": "humaneval",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/9",
+          "kind": "humaneval",
+          "n_ok": 2,
+          "rep1": 0.5,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/10",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/14",
+          "kind": "humaneval",
+          "n_ok": 2,
+          "rep1": 0.5,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/17",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/19",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/20",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/21",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/25",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/26",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/27",
+          "kind": "humaneval",
+          "n_ok": 2,
+          "rep1": 0.5,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/31",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/32",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/33",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/36",
+          "kind": "humaneval",
+          "n_ok": 2,
+          "rep1": 0.5,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/37",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/38",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/39",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/40",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/41",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/43",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/44",
+          "kind": "humaneval",
+          "n_ok": 3,
+          "rep1": 0.75,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/46",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        }
+      ]
+    }
+  },
+  "Qwen/Qwen3.5-4B": {
+    "model_id": "Qwen/Qwen3.5-4B",
+    "r1_pass": 64,
+    "r1_fail": 36,
+    "elapsed_sec": 1489.1,
+    "summary": {
+      "Standard_CodePlusError": {
+        "n_failures": 36,
+        "repair_at_1_pct": 12.5,
+        "repair_at_4_pct": 19.44,
+        "mean_ast_escape_from_broken": 0.0199
+      },
+      "CodeOnly_NoError": {
+        "n_failures": 36,
+        "repair_at_1_pct": 9.03,
+        "repair_at_4_pct": 13.89,
+        "mean_ast_escape_from_broken": 0.0327
+      },
+      "Blind_Indep_Resample": {
+        "n_failures": 36,
+        "repair_at_1_pct": 4.17,
+        "repair_at_4_pct": 8.33,
+        "mean_ast_escape_from_broken": 0.0605
+      },
+      "Wipe_FullAttn_Keep_DN_And_Error": {
+        "n_failures": 36,
+        "repair_at_1_pct": 6.25,
+        "repair_at_4_pct": 13.89,
+        "mean_ast_escape_from_broken": 0.0417
+      },
+      "CodeFree_ErrorOnly": {
+        "n_failures": 36,
+        "repair_at_1_pct": 4.86,
+        "repair_at_4_pct": 13.89,
+        "mean_ast_escape_from_broken": 0.0581
+      },
+      "SelfDiagnose_Then_CleanReset": {
+        "n_failures": 36,
+        "repair_at_1_pct": 16.67,
+        "repair_at_4_pct": 25.0,
+        "mean_ast_escape_from_broken": 0.0983
+      }
+    },
+    "paired_tests": {
+      "CodeFree_ErrorOnly_vs_Standard_CodePlusError": {
+        "rep1_wx_p": 0.94531,
+        "rep4_wins": 3,
+        "rep4_losses": 5,
+        "rep4_mcn_p": 0.85547
+      },
+      "CodeFree_ErrorOnly_vs_Blind_Indep_Resample": {
+        "rep1_wx_p": 0.5,
+        "rep4_wins": 3,
+        "rep4_losses": 1,
+        "rep4_mcn_p": 0.3125
+      },
+      "SelfDiagnose_Then_CleanReset_vs_Standard_CodePlusError": {
+        "rep1_wx_p": 0.23975,
+        "rep4_wins": 4,
+        "rep4_losses": 2,
+        "rep4_mcn_p": 0.34375
+      },
+      "SelfDiagnose_Then_CleanReset_vs_Blind_Indep_Resample": {
+        "rep1_wx_p": 0.02051,
+        "rep4_wins": 7,
+        "rep4_losses": 1,
+        "rep4_mcn_p": 0.03516
+      },
+      "Wipe_FullAttn_Keep_DN_And_Error_vs_Standard_CodePlusError": {
+        "rep1_wx_p": 0.97266,
+        "rep4_wins": 2,
+        "rep4_losses": 4,
+        "rep4_mcn_p": 0.89062
+      },
+      "Wipe_FullAttn_Keep_DN_And_Error_vs_Blind_Indep_Resample": {
+        "rep1_wx_p": 1.0,
+        "rep4_wins": 2,
+        "rep4_losses": 0,
+        "rep4_mcn_p": 0.25
+      },
+      "Blind_Indep_Resample_vs_Standard_CodePlusError": {
+        "rep1_wx_p": 0.98438,
+        "rep4_wins": 1,
+        "rep4_losses": 5,
+        "rep4_mcn_p": 0.98438
+      }
+    },
+    "records": {
+      "Standard_CodePlusError": [
+        {
+          "id": "mbpp_143",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.1
+        },
+        {
+          "id": "mbpp_160",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.029975
+        },
+        {
+          "id": "mbpp_164",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.02415
+        },
+        {
+          "id": "mbpp_165",
+          "kind": "mbpp",
+          "n_ok": 4,
+          "rep1": 1.0,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_223",
+          "kind": "mbpp",
+          "n_ok": 4,
+          "rep1": 1.0,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.01315
+        },
+        {
+          "id": "mbpp_226",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.022075
+        },
+        {
+          "id": "mbpp_228",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.006275
+        },
+        {
+          "id": "mbpp_229",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.067425
+        },
+        {
+          "id": "mbpp_235",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.101175
+        },
+        {
+          "id": "mbpp_237",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.073225
+        },
+        {
+          "id": "mbpp_239",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.01825
+        },
+        {
+          "id": "mbpp_240",
+          "kind": "mbpp",
+          "n_ok": 4,
+          "rep1": 1.0,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.12510000000000002
+        },
+        {
+          "id": "mbpp_242",
+          "kind": "mbpp",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_245",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_247",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_248",
+          "kind": "mbpp",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.00825
+        },
+        {
+          "id": "mbpp_251",
+          "kind": "mbpp",
+          "n_ok": 3,
+          "rep1": 0.75,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_259",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.1269
+        },
+        {
+          "id": "mbpp_260",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/1",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/6",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/10",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/17",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/19",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/20",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/21",
+          "kind": "humaneval",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/25",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/31",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/32",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/33",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/37",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/38",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/39",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/40",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/43",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/46",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        }
+      ],
+      "CodeOnly_NoError": [
+        {
+          "id": "mbpp_143",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.1
+        },
+        {
+          "id": "mbpp_160",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.029975
+        },
+        {
+          "id": "mbpp_164",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.012375
+        },
+        {
+          "id": "mbpp_165",
+          "kind": "mbpp",
+          "n_ok": 4,
+          "rep1": 1.0,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_223",
+          "kind": "mbpp",
+          "n_ok": 3,
+          "rep1": 0.75,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0431
+        },
+        {
+          "id": "mbpp_226",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.092225
+        },
+        {
+          "id": "mbpp_228",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.16082500000000002
+        },
+        {
+          "id": "mbpp_229",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.22102499999999997
+        },
+        {
+          "id": "mbpp_235",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.137625
+        },
+        {
+          "id": "mbpp_237",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.073225
+        },
+        {
+          "id": "mbpp_239",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.01605
+        },
+        {
+          "id": "mbpp_240",
+          "kind": "mbpp",
+          "n_ok": 4,
+          "rep1": 1.0,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.11362499999999999
+        },
+        {
+          "id": "mbpp_242",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_245",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_247",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_248",
+          "kind": "mbpp",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.049
+        },
+        {
+          "id": "mbpp_251",
+          "kind": "mbpp",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_259",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.1269
+        },
+        {
+          "id": "mbpp_260",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/1",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/6",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/10",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/17",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/19",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/20",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/21",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/25",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/31",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/32",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/33",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/37",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/38",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/39",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/40",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/43",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/46",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        }
+      ],
+      "Blind_Indep_Resample": [
+        {
+          "id": "mbpp_143",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_160",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.041624999999999995
+        },
+        {
+          "id": "mbpp_164",
+          "kind": "mbpp",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.082025
+        },
+        {
+          "id": "mbpp_165",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_223",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.15393333333333334
+        },
+        {
+          "id": "mbpp_226",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.246075
+        },
+        {
+          "id": "mbpp_228",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.1023
+        },
+        {
+          "id": "mbpp_229",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.33915
+        },
+        {
+          "id": "mbpp_235",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.028574999999999996
+        },
+        {
+          "id": "mbpp_237",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.219675
+        },
+        {
+          "id": "mbpp_239",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.215825
+        },
+        {
+          "id": "mbpp_240",
+          "kind": "mbpp",
+          "n_ok": 4,
+          "rep1": 1.0,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.18380000000000002
+        },
+        {
+          "id": "mbpp_242",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_245",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_247",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_248",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0346
+        },
+        {
+          "id": "mbpp_251",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_259",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.5310250000000001
+        },
+        {
+          "id": "mbpp_260",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/1",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/6",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/10",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/17",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/19",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/20",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/21",
+          "kind": "humaneval",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/25",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/31",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/32",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/33",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/37",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/38",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/39",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/40",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/43",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/46",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        }
+      ],
+      "Wipe_FullAttn_Keep_DN_And_Error": [
+        {
+          "id": "mbpp_143",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_160",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.055600000000000004
+        },
+        {
+          "id": "mbpp_164",
+          "kind": "mbpp",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0849
+        },
+        {
+          "id": "mbpp_165",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_223",
+          "kind": "mbpp",
+          "n_ok": 3,
+          "rep1": 0.75,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.056825
+        },
+        {
+          "id": "mbpp_226",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.25227499999999997
+        },
+        {
+          "id": "mbpp_228",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.01645
+        },
+        {
+          "id": "mbpp_229",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.01875
+        },
+        {
+          "id": "mbpp_235",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0943
+        },
+        {
+          "id": "mbpp_237",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.31694999999999995
+        },
+        {
+          "id": "mbpp_239",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.127225
+        },
+        {
+          "id": "mbpp_240",
+          "kind": "mbpp",
+          "n_ok": 3,
+          "rep1": 0.75,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.30662500000000004
+        },
+        {
+          "id": "mbpp_242",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_245",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_247",
+          "kind": "mbpp",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_248",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.11465
+        },
+        {
+          "id": "mbpp_251",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_259",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.055975
+        },
+        {
+          "id": "mbpp_260",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/1",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/6",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/10",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/17",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/19",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/20",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/21",
+          "kind": "humaneval",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/25",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/31",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/32",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/33",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/37",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/38",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/39",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/40",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/43",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/46",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        }
+      ],
+      "CodeFree_ErrorOnly": [
+        {
+          "id": "mbpp_143",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_160",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.029975
+        },
+        {
+          "id": "mbpp_164",
+          "kind": "mbpp",
+          "n_ok": 2,
+          "rep1": 0.5,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.04913333333333333
+        },
+        {
+          "id": "mbpp_165",
+          "kind": "mbpp",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_223",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.063675
+        },
+        {
+          "id": "mbpp_226",
+          "kind": "mbpp",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.246075
+        },
+        {
+          "id": "mbpp_228",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.38495
+        },
+        {
+          "id": "mbpp_229",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.369425
+        },
+        {
+          "id": "mbpp_235",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.17202499999999998
+        },
+        {
+          "id": "mbpp_237",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.31694999999999995
+        },
+        {
+          "id": "mbpp_239",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.12910000000000002
+        },
+        {
+          "id": "mbpp_240",
+          "kind": "mbpp",
+          "n_ok": 2,
+          "rep1": 0.5,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.16435
+        },
+        {
+          "id": "mbpp_242",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_245",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_247",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_248",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0932
+        },
+        {
+          "id": "mbpp_251",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_259",
+          "kind": "mbpp",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.071825
+        },
+        {
+          "id": "mbpp_260",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/1",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/6",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/10",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/17",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/19",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/20",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/21",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/25",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/31",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/32",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/33",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/37",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/38",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/39",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/40",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/43",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/46",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        }
+      ],
+      "SelfDiagnose_Then_CleanReset": [
+        {
+          "id": "mbpp_143",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.339225
+        },
+        {
+          "id": "mbpp_160",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.122825
+        },
+        {
+          "id": "mbpp_164",
+          "kind": "mbpp",
+          "n_ok": 2,
+          "rep1": 0.5,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.04755
+        },
+        {
+          "id": "mbpp_165",
+          "kind": "mbpp",
+          "n_ok": 2,
+          "rep1": 0.5,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_223",
+          "kind": "mbpp",
+          "n_ok": 3,
+          "rep1": 0.75,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.10255
+        },
+        {
+          "id": "mbpp_226",
+          "kind": "mbpp",
+          "n_ok": 4,
+          "rep1": 1.0,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.21542499999999998
+        },
+        {
+          "id": "mbpp_228",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.6575
+        },
+        {
+          "id": "mbpp_229",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.38277500000000003
+        },
+        {
+          "id": "mbpp_235",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.5112333333333333
+        },
+        {
+          "id": "mbpp_237",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.31694999999999995
+        },
+        {
+          "id": "mbpp_239",
+          "kind": "mbpp",
+          "n_ok": 2,
+          "rep1": 0.5,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.16247499999999998
+        },
+        {
+          "id": "mbpp_240",
+          "kind": "mbpp",
+          "n_ok": 2,
+          "rep1": 0.5,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.1343
+        },
+        {
+          "id": "mbpp_242",
+          "kind": "mbpp",
+          "n_ok": 4,
+          "rep1": 1.0,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_245",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_247",
+          "kind": "mbpp",
+          "n_ok": 1,
+          "rep1": 0.25,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_248",
+          "kind": "mbpp",
+          "n_ok": 4,
+          "rep1": 1.0,
+          "rep4": 1.0,
+          "mean_ast_escape_from_broken": 0.15525000000000003
+        },
+        {
+          "id": "mbpp_251",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "mbpp_259",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.3907
+        },
+        {
+          "id": "mbpp_260",
+          "kind": "mbpp",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/1",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/6",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/10",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/17",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/19",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/20",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/21",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/25",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/31",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/32",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/33",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/37",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/38",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/39",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/40",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/43",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        },
+        {
+          "id": "HumanEval/46",
+          "kind": "humaneval",
+          "n_ok": 0,
+          "rep1": 0.0,
+          "rep4": 0.0,
+          "mean_ast_escape_from_broken": 0.0
+        }
+      ]
+    }
+  }
+}
