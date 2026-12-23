@@ -56,7 +56,7 @@ def make_fig6(e6: dict):
     ax.set_xscale("log", base=2)
     ax.set_xticks(ts)
     ax.set_xticklabels([str(t) for t in ts])
-    ax.annotate("Even at t=1 with 8/8 DIFFERENT words\n('def', 'Theorem', 'Autumn', '17', ...):\n4B L0 |cos(v₁)| = 0.965!",
+    ax.annotate("Even at t=1 with 8/8 DIFFERENT words\n('def', 'Theorem', 'Autumn', '17', ...):\n4B L0 |cos(v₁)| = 0.965",
                 xy=(1, 0.965), xytext=(1.15, 0.785),
                 fontsize=7.8, fontweight="bold", color="#991B1B",
                 arrowprops=dict(arrowstyle="->", color="#DC2626", lw=1.2),
@@ -103,7 +103,7 @@ def make_fig6(e6: dict):
         ax.bar(xc + (si - 1) * w, vals, width=w, color=PAL[key], label=f"{key} (W=12 Base PPL={p0:.2f})", alpha=0.92)
         for bi, v in enumerate(vals):
             ax.text(xc[bi] + (si - 1) * w, v + 1.5, f"{v:+.1f}%", ha="center", va="bottom", fontsize=7.7, fontweight="bold", color=PAL[key])
-    ax.annotate("Under KV Eviction (W=12):\nHaiku Sink heals 92–95% of the\n+55–82% ZeroSink explosion;\n4B bypass flips to +9.3–10.2%!",
+    ax.annotate("Under KV Eviction (W=12):\nHaiku Sink heals 92–95% of the\n+55–82% ZeroSink explosion;\n4B bypass flips to +9.3–10.2%",
                 xy=(1.0, 6.0), xytext=(0.72, 54.0),
                 fontsize=7.9, fontweight="bold", color="#1E293B",
                 arrowprops=dict(arrowstyle="->", color="#475569", lw=1.2),
@@ -160,13 +160,13 @@ def make_fig7(e7: dict):
         ax.legend(loc="upper left", fontsize=8.0, frameon=True, framealpha=0.94)
 
         if pi == 0:
-            ax.annotate("2.45× Rep@1 vs Std (Wx p=0.0042!)\nWipe FA: 2.3× Rep@4 (McN p=0.0059!)",
+            ax.annotate("2.45× Rep@1 vs Std (Wx p=0.0042)\nWipe FA: 2.3× Rep@4 (McN p=0.0059)",
                         xy=(5 - w / 2, 18.2), xytext=(1.55, 36.8),
                         fontsize=7.6, fontweight="bold", color="#1E3A8A",
                         arrowprops=dict(arrowstyle="->", color="#2563EB", lw=1.2),
                         bbox=dict(boxstyle="round,pad=0.26", fc="#EFF6FF", ec="#2563EB", lw=0.9))
         else:
-            ax.annotate("ONLY method winning on 4B:\n4.0× Blind Rep@1 (p=0.0205)\n3.0× Blind Rep@4 (p=0.0352)\n+5.6 pp over Standard!",
+            ax.annotate("Consistent across 4B:\n4.0× Blind Rep@1 (p=0.0205)\n3.0× Blind Rep@4 (p=0.0352)\n+5.6 pp over Standard",
                         xy=(5 - w / 2, 18.6), xytext=(1.55, 25.5),
                         fontsize=7.6, fontweight="bold", color="#1E3A8A",
                         arrowprops=dict(arrowstyle="->", color="#2563EB", lw=1.2),
@@ -181,7 +181,7 @@ def make_fig7(e7: dict):
     for i in range(len(conds)):
         ax.text(x[i] - w / 2, esc2[i] + 0.0025, f"{esc2[i]:.3f}", ha="center", va="bottom", fontsize=7.0, fontweight="bold", color="#B45309", rotation=0)
         ax.text(x[i] + w / 2, esc4[i] + 0.0025, f"{esc4[i]:.3f}", ha="center", va="bottom", fontsize=7.0, fontweight="bold", color="#991B1B", rotation=0)
-    ax.annotate("Standard Retry Copy-Trap:\nAST Escape = 0.020–0.023\n(98% locked to broken code!)",
+    ax.annotate("Standard Retry Copy-Trap:\nAST Escape = 0.020–0.023\n(98% locked to broken code)",
                 xy=(1.0, 0.028), xytext=(0.45, 0.115),
                 fontsize=7.8, fontweight="bold", color="#991B1B",
                 arrowprops=dict(arrowstyle="->", color="#DC2626", lw=1.2),

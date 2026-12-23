@@ -155,7 +155,7 @@ def make_fig2(e3: dict):
             y_off = 0.35 if val >= 0 else -0.45
             va = "bottom" if val >= 0 else "top"
             ax.text(x[bi] + (si - 1) * w, val + y_off, f"{val:+.1f}%", ha="center", va=va, fontsize=7.0, fontweight="bold", color=PALETTE[key])
-    ax.annotate("2B Double Dissociation:\nDeleting Sink spikes PPL +14.5%,\nHaiku Sink restores PPL −0.4%!",
+    ax.annotate("2B Double Dissociation:\nDeleting Sink spikes PPL +14.5%,\nHaiku Sink restores PPL −0.4%",
                 xy=(0.0, 14.5), xytext=(1.35, 11.2),
                 fontsize=8.3, fontweight="bold", color="#92400E",
                 arrowprops=dict(arrowstyle="->", color="#D97706", lw=1.3),
@@ -178,7 +178,7 @@ def make_fig2(e3: dict):
         ax.bar(xb + (si - 1) * w, accs, width=w, color=PALETTE[key], label=lbl, alpha=0.9)
         for bi, val in enumerate(accs):
             ax.text(xb[bi] + (si - 1) * w, val + 1.2, f"{val:.0f}%", ha="center", va="bottom", fontsize=7.4, fontweight="bold", color=PALETTE[key])
-    ax.annotate("Semantic Subspace (<15% energy):\nHaiku Sem cuts 0.8B −60%, 2B −50%;\n4B bypasses DeltaNet via 8 Full-Attn layers!",
+    ax.annotate("Semantic Subspace (<15% energy):\nHaiku Sem cuts 0.8B −60%, 2B −50%;\n4B bypasses DeltaNet via 8 Full-Attn layers",
                 xy=(5.0, 29.0), xytext=(2.05, 81.5),
                 fontsize=8.1, fontweight="bold", color="#1E293B",
                 arrowprops=dict(arrowstyle="->", color="#475569", lw=1.2),
@@ -258,7 +258,7 @@ def make_fig3(e2: dict, e3: dict):
         for bi, v in enumerate(vals):
             ax.text(x[bi] + (mi - 1) * w, v + 1.4, f"{v:.1f}%", ha="center", va="bottom", fontsize=8.0, fontweight="bold", color=col)
 
-    ax.annotate("Wiping 25% Full-Attn KV\ncrushes creativity across\nALL 3 scales (−67% at 4B!)",
+    ax.annotate("Wiping 25% Full-Attn KV\nreduces creativity across\nALL 3 scales (−67% at 4B)",
                 xy=(2.25, 29.0), xytext=(1.05, 76.0),
                 fontsize=8.3, fontweight="bold", color="#991B1B",
                 arrowprops=dict(arrowstyle="->", color="#DC2626", lw=1.3),

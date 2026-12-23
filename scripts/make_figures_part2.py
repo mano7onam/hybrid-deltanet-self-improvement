@@ -60,7 +60,7 @@ def make_fig4(e4: dict):
     for k, lbl, col, mk, ls, lw in arm_styles:
         ys = [b0["mbpp_pass_at_1_pct"]] + [r["eval"]["mbpp_pass_at_1_pct"] for r in e4["arms"][k]["rounds"]]
         ax.plot(rounds, ys, marker=mk, markersize=6.0, lw=lw, linestyle=ls, color=col, label=lbl)
-    ax.annotate("FullAttnOnly (6 FA layers):\n47.7% (+8.2 pp, #1!)",
+    ax.annotate("FullAttnOnly (6 FA layers):\n47.7% (+8.2 pp)",
                 xy=(4.0, 47.7), xytext=(1.55, 48.2),
                 fontsize=8.2, fontweight="bold", color="#065F46",
                 arrowprops=dict(arrowstyle="->", color="#059669", lw=1.3),
@@ -83,14 +83,14 @@ def make_fig4(e4: dict):
     # Shaded chasm at R4 between FullAttnOnly (25.0%) and DeltaNetOnly (6.2%)
     ax.annotate("", xy=(4.08, 25.0), xytext=(4.08, 6.2),
                 arrowprops=dict(arrowstyle="<->", color="#1E293B", lw=1.8))
-    ax.text(3.96, 15.6, "4.0× OOD\nChasm!\n(+60% vs −60%)", ha="right", va="center",
+    ax.text(3.96, 15.6, "Single-seed N=32\ngap (variance-audited\nin exp05, N=64)", ha="right", va="center",
             fontsize=8.4, fontweight="bold", color="#1E293B",
             bbox=dict(boxstyle="round,pad=0.3", fc="#FFFBEB", ec="#D97706", lw=0.9))
-    ax.annotate("DeltaNetOnly collapses\nGSM8K −60% (15.6%→6.2%)",
+    ax.annotate("DeltaNetOnly: 15.6% → 6.2%\n(N = 32 single seed)",
                 xy=(4.0, 6.2), xytext=(1.35, 3.3),
                 fontsize=8.1, fontweight="bold", color="#991B1B",
                 arrowprops=dict(arrowstyle="->", color="#DC2626", lw=1.2))
-    ax.annotate("FullAttnOnly surges\nGSM8K +60% (15.6%→25.0%)!",
+    ax.annotate("FullAttnOnly: 15.6% → 25.0%\n(did not replicate at N=64)",
                 xy=(4.0, 25.0), xytext=(0.45, 24.4),
                 fontsize=8.1, fontweight="bold", color="#065F46",
                 arrowprops=dict(arrowstyle="->", color="#059669", lw=1.2))
@@ -100,7 +100,7 @@ def make_fig4(e4: dict):
     ax.set_ylim(2.0, 28.5)
     ax.set_xlabel("Online Verifiable Self-Improvement Round (Trained ONLY on MBPP)")
     ax.set_ylabel("Unseen Cross-Domain GSM8K-test Pass@4 (%)")
-    ax.set_title("B. Cross-Task Transfer vs. Collapse (4.0× Architectural Chasm)")
+    ax.set_title("B. Unseen GSM8K-test Pass@4 (Single-Seed N = 32)")
     ax.grid(True, linestyle="--", alpha=0.3)
 
     # Panel C: Internal DeltaNet Rank-1 Sink Shift vs. MBPP Pass@8 at Round 4
@@ -118,8 +118,8 @@ def make_fig4(e4: dict):
         "Standard_GRPO_FullHybrid":    "FullHybrid\n(62.5%, +0.06%)",
         "Standard_GRPO_DeltaNetOnly":  "DeltaNetOnly\n(65.6%, +0.01%)",
         "Standard_GRPO_FullAttnOnly":  "FullAttnOnly\n(65.6%, −0.12%)",
-        "Isothermal_Entropy_GRPO":     "Isothermal GRPO\n(71.9%, +0.17% Sink!)",
-        "AsymHybrid_Contrastive_GRPO": "AsymHybrid (Ours)\n(71.9%, −0.19% Sink!)",
+        "Isothermal_Entropy_GRPO":     "Isothermal GRPO\n(71.9%, +0.17% Sink)",
+        "AsymHybrid_Contrastive_GRPO": "AsymHybrid (Ours)\n(71.9%, −0.19% Sink)",
     }
     for k, _, col, mk, _, _ in arm_styles:
         ef = e4["arms"][k]["rounds"][-1]["eval"]
@@ -197,7 +197,7 @@ def make_fig5(e5: dict):
         ax.text(x[i] - w / 2, u_eval[i] + 2.2, f"{u_eval[i]}", ha="center", va="bottom", fontsize=8.3, fontweight="bold", color=cols[i])
         if i > 0:
             ax.text(x[i] + w / 2, u_train[i] + 2.2, f"{u_train[i]}", ha="center", va="bottom", fontsize=8.3, fontweight="bold", color=cols[i])
-    ax.annotate("+48.7% Held-Out Algos\n+28.4% Mined During RLVR!",
+    ax.annotate("+48.7% Held-Out Algos\n+28.4% Mined During RLVR",
                 xy=(3.15, 174), xytext=(0.45, 166),
                 fontsize=8.0, fontweight="bold", color="#1E3A8A",
                 arrowprops=dict(arrowstyle="->", color="#2563EB", lw=1.3),
@@ -220,7 +220,7 @@ def make_fig5(e5: dict):
         ax.text(x[i] - w / 2, g1s[i] + 0.45, f"{g1s[i]:.1f}%", ha="center", va="bottom", fontsize=8.0, fontweight="bold", color=cols[i])
         ax.text(x[i] + w / 2, g4s[i] + 0.45, f"{g4s[i]:.1f}%", ha="center", va="bottom", fontsize=8.0, fontweight="bold", color=cols[i])
     ax.text(0.5, 0.96,
-            "Honest Seed-777 Audit (N = 64 GSM8K):\nSeed-2026's 4.0× OOD gap did NOT replicate on\nStandard FullAttnOnly, proving N=32 variance.\nAsymHybrid+FullAttnOnly leads BOTH OOD P@1 & P@4!",
+            "Honest Seed-777 Audit (N = 64 GSM8K):\nSeed-2026's 4.0× OOD gap did NOT replicate on\nStandard FullAttnOnly, proving N=32 variance.\nAsymHybrid+FullAttnOnly leads OOD P@1 & P@4",
             transform=ax.transAxes, ha="center", va="top", fontsize=7.4, fontweight="bold",
             color="#92400E", bbox=dict(boxstyle="round,pad=0.30", fc="#FFFBEB", ec="#D97706", lw=0.9))
     ax.set_xticks(x)

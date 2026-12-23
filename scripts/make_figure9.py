@@ -6,10 +6,10 @@
 # ]
 # ///
 """
-make_figure9.py — Publication-Grade 300 DPI Figure 9 (Updated with exp11!):
+make_figure9.py — Publication-Grade 300 DPI Figure 9 (Updated with exp11):
 Complete 2-Seed Second-Scale Replication on Qwen/Qwen3.5-4B (exp09 seed=4040 + exp11 seed=9090):
   Panel A: Pooled 2-Seed Sweep (144 MBPP + 144 UNSEEN HumanEval + 88 OOD GSM8K)
-  Panel B: Scale-Dependent Adaptation Scope on seed=9090 (FullAttnOnly vs FullHybrid at 4B!)
+  Panel B: Scale-Dependent Adaptation Scope on seed=9090 (FullAttnOnly vs FullHybrid at 4B)
   Panel C: 2-Seed Mechanistic Proof (1.85x Useful Gradient Volume & Entropy Stability)
 """
 
@@ -79,7 +79,7 @@ def main():
         ax.text(x[i],     vs[i] + 1.0, f"{vs[i]:.1f}", ha="center", va="bottom", fontsize=7.0, fontweight="bold", color="#065F46")
         ax.text(x[i] + w, va[i] + 1.0, f"{va[i]:.1f}", ha="center", va="bottom", fontsize=7.2, fontweight="bold", color="#1D4ED8")
 
-    ax.annotate("2-Seed Pooled Paired Tests (vs Std GRPO):\nALL 288 Coding: Wx p = 0.0084!\nUNSEEN HumanEval: Wx p = 0.0049!\nOOD GSM8K(88): Wx p = 0.0430 (vs R0: 0.0039)!",
+    ax.annotate("2-Seed Pooled Paired Tests (vs Std GRPO):\nALL 288 Coding: Wx p = 0.0084\nUNSEEN HumanEval: Wx p = 0.0049\nOOD GSM8K(88): Wx p = 0.0430 (vs R0: 0.0039)",
                 xy=(1 + w, 53.5), xytext=(1.55, 69.0),
                 fontsize=7.3, fontweight="bold", color="#1E3A8A",
                 arrowprops=dict(arrowstyle="->", color="#2563EB", lw=1.2),
@@ -116,7 +116,7 @@ def main():
         ax.text(x2[i] + 0.5 * w2, vals_fa[i] + 0.9, f"{vals_fa[i]:.1f}", ha="center", va="bottom", fontsize=6.8, fontweight="bold", color="#1D4ED8")
         ax.text(x2[i] + 1.5 * w2, vals_fh[i] + 0.9, f"{vals_fh[i]:.1f}", ha="center", va="bottom", fontsize=6.6, fontweight="bold", color="#6D28D9")
 
-    ax.annotate("4B Adaptation Scope Law (exp11, seed=9090):\nUpdating 24 DeltaNet layers at 4B (FullHybrid)\nover-perturbs OOD (HE 40.6% vs 47.8%, p=0.006)!\nIsolating AsymHybrid to 8 Full-Attn layers wins ALL!",
+    ax.annotate("4B Adaptation Scope Law (exp11, seed=9090):\nUpdating 24 DeltaNet layers at 4B (FullHybrid)\nover-perturbs OOD (HE 40.6% vs 47.8%, p=0.006)\nIsolating AsymHybrid to 8 Full-Attn layers leads all splits",
                 xy=(1 + 0.5 * w2, 51.5), xytext=(0.95, 65.5),
                 fontsize=7.1, fontweight="bold", color="#4C1D95",
                 arrowprops=dict(arrowstyle="->", color="#7C3AED", lw=1.2),
@@ -154,7 +154,7 @@ def main():
         ax2.text(r - bw / 2, n1 + 1.5, str(n1), ha="center", va="bottom", fontsize=7.6, fontweight="bold", color="#065F46")
         ax2.text(r + bw / 2, n2 + 1.5, str(n2), ha="center", va="bottom", fontsize=7.6, fontweight="bold", color="#1D4ED8")
 
-    ax.annotate("Both 4B Seeds Replicate:\n1.85× Useful Gradients (253 vs 137),\n7 Dead-Zone Rescues vs 0,\nNo R2 Collapse!",
+    ax.annotate("Both 4B Seeds Replicate:\n1.85× Useful Gradients (253 vs 137),\n7 Dead-Zone Rescues vs 0,\nNo R2 Collapse",
                 xy=(2.0, h_std_m[1] - 0.005), xytext=(2.28, 0.032),
                 fontsize=7.1, fontweight="bold", color="#991B1B",
                 arrowprops=dict(arrowstyle="->", color="#DC2626", lw=1.2),

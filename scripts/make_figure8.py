@@ -6,7 +6,7 @@
 # ]
 # ///
 """
-make_figure8.py — Publication-Grade 300 DPI Figure 8 (Updated with exp10!):
+make_figure8.py — Publication-Grade 300 DPI Figure 8 (Updated with exp10):
 Full 7-Arm R=8 Recursive Online RLVR & 2x2 Causal Component Ablation on ALL 421 Official Tasks
 (257 MBPP-test + 164 UNSEEN HumanEval) on Qwen/Qwen3.5-2B (exp08 + exp10).
 """
@@ -69,7 +69,7 @@ def main():
     for i in range(len(arms)):
         ax.text(x[i] - w / 2, p1[i] + 0.9, f"{p1[i]:.1f}", ha="center", va="bottom", fontsize=7.0, fontweight="bold", color=cols[i])
         ax.text(x[i] + w / 2, p4[i] + 0.9, f"{p4[i]:.1f}", ha="center", va="bottom", fontsize=7.0, fontweight="bold", color=cols[i])
-    ax.annotate("#1 MBPP-257 Pass@1 (52.1%):\nAsym+FullHybrid beats Std FullHybrid:\n+4.1 pp P@1 (p=0.0083), +4.7 pp P@4 (p=0.0288)!\nDN Rank-1 Sink: 83.76%→82.69% (EffR 8.70)",
+    ax.annotate("#1 MBPP-257 Pass@1 (52.1%):\nAsym+FullHybrid beats Std FullHybrid:\n+4.1 pp P@1 (p=0.0083), +4.7 pp P@4 (p=0.0288)\nDN Rank-1 Sink: 83.76%→82.69% (EffR 8.70)",
                 xy=(6 - w / 2, 56.8), xytext=(0.05, 77.5),
                 fontsize=7.3, fontweight="bold", color="#4C1D95",
                 arrowprops=dict(arrowstyle="->", color="#7C3AED", lw=1.2),
@@ -91,7 +91,7 @@ def main():
     for i in range(len(arms)):
         ax.text(x[i] - w / 2, h1[i] + 0.6, f"{h1[i]:.1f}", ha="center", va="bottom", fontsize=7.0, fontweight="bold", color=cols[i])
         ax.text(x[i] + w / 2, h4[i] + 0.6, f"{h4[i]:.1f}", ha="center", va="bottom", fontsize=7.0, fontweight="bold", color=cols[i])
-    ax.annotate("#1 UNSEEN HumanEval (26.8% / 39.6%):\nAsym+FullHybrid beats Asym+FA (p=0.0034,\nP@4 14-5 p=0.0318) & Std FA (p=0.00021)!\n2×2 Synergy on FA: p=0.0018 & p=0.0003",
+    ax.annotate("#1 UNSEEN HumanEval (26.8% / 39.6%):\nAsym+FullHybrid beats Asym+FA (p=0.0034,\nP@4 14-5 p=0.0318) & Std FA (p=0.00021)\n2×2 Synergy on FA: p=0.0018 & p=0.0003",
                 xy=(6 - w / 2, 29.8), xytext=(1.55, 43.0),
                 fontsize=7.3, fontweight="bold", color="#4C1D95",
                 arrowprops=dict(arrowstyle="->", color="#7C3AED", lw=1.2),
@@ -113,7 +113,7 @@ def main():
     ax.bar(x, ua_he, width=0.58, bottom=ua_mb, color=cols, alpha=0.42, edgecolor=cols, linewidth=1.2, hatch="..", label="HumanEval-164 Unique Valid AST Algos")
     for i in range(len(arms)):
         ax.text(x[i], tot[i] + 6, f"{tot[i]}", ha="center", va="bottom", fontsize=7.9, fontweight="bold", color=cols[i])
-    ax.annotate("#1 ALL 421 Tasks (Asym+FullHybrid):\n42.3% P@1 / 56.5% P@4 / 449 Algos!\nvs Std FullHybrid: P@1 p=0.0022, Algos p=1e-5\nvs Std FA: P@1 p=0.0009, P@4 p=0.0031",
+    ax.annotate("#1 ALL 421 Tasks (Asym+FullHybrid):\n42.3% P@1 / 56.5% P@4 / 449 Algos\nvs Std FullHybrid: P@1 p=0.0022, Algos p=1e-5\nvs Std FA: P@1 p=0.0009, P@4 p=0.0031",
                 xy=(6, tot[6] + 28), xytext=(-0.45, 502),
                 fontsize=7.2, fontweight="bold", color="#065F46",
                 arrowprops=dict(arrowstyle="->", color="#059669", lw=1.2),

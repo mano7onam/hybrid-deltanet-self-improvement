@@ -8,7 +8,7 @@
 ![R=8 Ablation & FullHybrid Orthogonality](figures/fig8_exp08_r8_2x2_ablation_421tasks.png)
 
 ## Overview
-Twelve reproducible experiments (`exp00`–`exp11`) across **three hybrid scales** (`Qwen/Qwen3.5-0.8B`, `2B`, `4B`: 75% `Gated DeltaNet` + 25% `Full Attention`), **three official public benchmarks** (`MBPP-sanitized` all 257 test tasks, unseen `HumanEval` all 164 tasks, `GSM8K`), and **>30,000 sandboxed executions** with zero human gold solutions and zero LLM judges.
+Thirteen reproducible experiments (`exp00`–`exp12`) across **three hybrid scales** (`Qwen/Qwen3.5-0.8B`, `2B`, `4B`: 75% `Gated DeltaNet` + 25% `Full Attention`), **three official public benchmarks** (`MBPP-sanitized` all 257 test tasks, unseen `HumanEval` all 164 tasks, `GSM8K`), and **>33,000 sandboxed executions (including `EvalPlus HumanEval+` 80x stricter edge-case tests)** with zero human gold solutions and zero LLM judges.
 
 ### Key Findings
 1. **Zero-BOS `DeltaNet Rank-1 Sink` (`exp01`, `exp03`, `exp06`):** `85.1%–88.7%` of Frobenius energy in every `128×128` `Gated DeltaNet` matrix concentrates into a single domain-invariant rank-1 mode (Layer 0: `98.1%–99.8%`), emerging even at `t=1` with zero special tokens across `8/8` distinct initial words (`|cos(v1)| = 0.897–0.965`) via a `1.8×` first-token write-gate impulse (`beta_0 ≈ 0.84` vs `0.47`). Under sliding-window KV eviction (`W=12`), deleting Mode 1 spikes `GSM8K` perplexity `+55.4%` (`0.8B`) and `+81.7%` (`2B`), whereas transplanting Mode 1 from an unrelated autumn haiku heals `92%–95%` (`+4.2% / +4.4%`) and unmasks `4B`'s short-context `Full-Attention` bypass (`-3.4% → +10.2%`).
@@ -27,4 +27,5 @@ uv run scripts/exp08_r8_ablation_humaneval_mbpp257.py
 uv run scripts/exp10_asym_fullhybrid_r8.py
 uv run scripts/exp09_qwen35_4b_scale_replication.py
 uv run scripts/exp11_qwen35_4b_seed9090.py
+uv run scripts/exp12_evalplus_humanevalplus_audit.py
 ```
