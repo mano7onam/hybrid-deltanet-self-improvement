@@ -130,7 +130,7 @@ def main():
 
     # Vertical reference line at SelfDiagnose gen tokens
     ax.axvline(pooled_gt[4], color="#2563EB", linestyle=":", linewidth=1.3, alpha=0.75)
-    ax.annotate("Pareto Efficiency (Pooled N = 87, 2-sided):\nSelfDiag+Reset (B=4) uses 12.3% fewer\ngenerated tokens than Std B=5 (565 vs 644)\nyet wins Rep@1 (16.1% vs 9.2%, p=0.0193)\n& Rep@B (27.6% vs 18.4%, 12-4 p=0.0768)",
+    ax.annotate("Decode-Token Efficiency (Pooled N = 87, 2-sided):\nSelfDiag+Reset (B=4) uses 12.3% fewer\ngenerated tokens than Std B=5 (565 vs 644)\nyet improves Rep@1 (16.1% vs 9.2%, p=0.0193)\n& Rep@B (27.6% vs 18.4%, 12-4 p=0.0768)",
                 xy=(pooled_gt[4], pooled_rB[4] + 0.5), xytext=(486, 31.8),
                 fontsize=7.3, fontweight="bold", color="#065F46",
                 arrowprops=dict(arrowstyle="->", color="#059669", lw=1.2),

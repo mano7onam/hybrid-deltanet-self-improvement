@@ -225,7 +225,7 @@ def make_fig3(e2: dict, e3: dict):
     # Plot theoretical/exact Verifier-Gated Asymmetric Router point (routes R1 pass -> Wipe_DeltaNet_Only, R1 fail -> Indep_Sample_Temp08!)
     ax.scatter(s["Indep_Sample_Temp08"]["pass_at_2_pct"], s["Wipe_DeltaNet_Only"]["valid_novel_rate_pct"],
                color="#10B981", marker="*", s=340, edgecolors="#064E3B", linewidth=1.2, zorder=7)
-    ax.annotate("Verifier-Gated AsymHybrid\n(Pass→Wipe DN | Fail→Reset)\nPareto Dominator (51.2%, 45.7%)",
+    ax.annotate("Verifier-Gated AsymHybrid\n(Pass→Wipe DN | Fail→Reset)\nCombined frontier (51.2%, 45.7%)",
                 xy=(51.25, 45.7), xytext=(-140, 12), textcoords="offset points",
                 fontsize=8.3, fontweight="bold", color="#065F46",
                 arrowprops=dict(arrowstyle="->", color="#059669", lw=1.3),
@@ -271,7 +271,7 @@ def make_fig3(e2: dict, e3: dict):
     ax.grid(True, axis="y", linestyle="--", alpha=0.3)
     ax.legend(loc="upper left", fontsize=8.2, frameon=True, framealpha=0.92)
 
-    fig.suptitle("Hybrid Functional Bifurcation: Full-Attention Drives Creative Contrast, While Failure-Anchored KV Blocks Repair", fontsize=12.3, fontweight="bold", y=1.01)
+    fig.suptitle("Hybrid Functional Bifurcation: Full-Attention Anchors Novelty, While Failure-Anchored KV Blocks Repair", fontsize=12.3, fontweight="bold", y=1.01)
     plt.tight_layout()
     out = FIG_DIR / "fig3_asymmetric_hybrid_memory_routing_n80.png"
     fig.savefig(out, bbox_inches="tight")

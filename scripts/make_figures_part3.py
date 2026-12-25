@@ -103,7 +103,7 @@ def make_fig6(e6: dict):
         ax.bar(xc + (si - 1) * w, vals, width=w, color=PAL[key], label=f"{key} (W=12 Base PPL={p0:.2f})", alpha=0.92)
         for bi, v in enumerate(vals):
             ax.text(xc[bi] + (si - 1) * w, v + 1.5, f"{v:+.1f}%", ha="center", va="bottom", fontsize=7.7, fontweight="bold", color=PAL[key])
-    ax.annotate("Under KV Eviction (W=12):\nHaiku Sink heals 92–95% of the\n+55–82% ZeroSink explosion;\n4B bypass flips to +9.3–10.2%",
+    ax.annotate("Under KV Eviction (W=12):\nHaiku Sink recovers 92–95% of the\n+55–82% ZeroSink surge;\n4B bypass flips to +9.3–10.2%",
                 xy=(1.0, 6.0), xytext=(0.72, 54.0),
                 fontsize=7.9, fontweight="bold", color="#1E293B",
                 arrowprops=dict(arrowstyle="->", color="#475569", lw=1.2),
@@ -111,7 +111,7 @@ def make_fig6(e6: dict):
     ax.set_xticks(xc)
     ax.set_xticklabels([lbl for _, lbl in conds])
     ax.set_ylabel("GSM8K PPL Surge Under KV Eviction (%)")
-    ax.set_title("C. Sliding-Window KV Eviction Unmasks DeltaNet")
+    ax.set_title("C. Sliding-Window KV Eviction Exposes DeltaNet")
     ax.set_ylim(0, 96)
     ax.grid(True, axis="y", linestyle="--", alpha=0.3)
     ax.legend(loc="upper right", fontsize=7.7, frameon=True, framealpha=0.94)
@@ -194,7 +194,7 @@ def make_fig7(e7: dict):
     ax.grid(True, axis="y", linestyle="--", alpha=0.3)
     ax.legend(loc="upper right", fontsize=8.0, frameon=True, framealpha=0.94)
 
-    fig.suptitle("Dissecting the Failure-Anchor Trap & Teacher-Free Self-Repair Across 2B & 4B (2,088 Verified Executions)", fontsize=12.8, fontweight="bold", y=1.01)
+    fig.suptitle("Failure-Anchor Copy-Trap Analysis & Teacher-Free Self-Repair Across 2B & 4B (2,088 Verified Executions)", fontsize=12.8, fontweight="bold", y=1.01)
     plt.tight_layout()
     out = FIG_DIR / "fig7_exp07_failure_anchor_trap_2b_4b.png"
     fig.savefig(out, bbox_inches="tight")

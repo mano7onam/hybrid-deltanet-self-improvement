@@ -220,13 +220,13 @@ def make_fig5(e5: dict):
         ax.text(x[i] - w / 2, g1s[i] + 0.45, f"{g1s[i]:.1f}%", ha="center", va="bottom", fontsize=8.0, fontweight="bold", color=cols[i])
         ax.text(x[i] + w / 2, g4s[i] + 0.45, f"{g4s[i]:.1f}%", ha="center", va="bottom", fontsize=8.0, fontweight="bold", color=cols[i])
     ax.text(0.5, 0.96,
-            "Honest Seed-777 Audit (N = 64 GSM8K):\nSeed-2026's 4.0× OOD gap did NOT replicate on\nStandard FullAttnOnly, proving N=32 variance.\nAsymHybrid+FullAttnOnly leads OOD P@1 & P@4",
+            "Seed-777 Audit (N = 64 GSM8K):\nSeed-2026's 4.0× OOD gap did not replicate on\nStandard FullAttnOnly (small-sample N=32 variance).\nAsymHybrid+FullAttnOnly leads OOD P@1 & P@4",
             transform=ax.transAxes, ha="center", va="top", fontsize=7.4, fontweight="bold",
             color="#92400E", bbox=dict(boxstyle="round,pad=0.30", fc="#FFFBEB", ec="#D97706", lw=0.9))
     ax.set_xticks(x)
     ax.set_xticklabels([lbl for _, lbl, _, _ in order], fontsize=8.8)
     ax.set_ylabel("Unseen Cross-Domain GSM8K-test Accuracy (%)  [N = 64]")
-    ax.set_title("C. Honest Multi-Seed OOD Retention Audit")
+    ax.set_title("C. Multi-Seed OOD Retention Audit")
     ax.set_ylim(0, 34.0)
     ax.grid(True, axis="y", linestyle="--", alpha=0.3)
     ax.legend(loc="upper right", bbox_to_anchor=(1.0, 0.78), fontsize=7.8, frameon=True, framealpha=0.95)
