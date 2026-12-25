@@ -118,7 +118,7 @@ def make_fig1(e3: dict):
     ax.grid(True, axis="y", linestyle="--", alpha=0.3)
     ax.legend(loc="upper left", fontsize=8.2, frameon=True, framealpha=0.92)
 
-    fig.suptitle("Gated DeltaNet Rank-1 Sink Anatomy Across 2026 Hybrid Qwen3.5 Scales (8 Unrelated Domains)", fontsize=13, fontweight="bold", y=1.01)
+    fig.suptitle("Gated DeltaNet Rank-1 Sink Anatomy Across Hybrid Qwen3.5 Scales (8 Unrelated Domains)", fontsize=13, fontweight="bold", y=1.01)
     plt.tight_layout()
     out = FIG_DIR / "fig1_deltanet_rank1_sink_hourglass.png"
     fig.savefig(out, bbox_inches="tight")
@@ -258,7 +258,7 @@ def make_fig3(e2: dict, e3: dict):
         for bi, v in enumerate(vals):
             ax.text(x[bi] + (mi - 1) * w, v + 1.4, f"{v:.1f}%", ha="center", va="bottom", fontsize=8.0, fontweight="bold", color=col)
 
-    ax.annotate("Wiping 25% Full-Attn KV\nreduces creativity across\nALL 3 scales (−67% at 4B)",
+    ax.annotate("Wiping 25% Full-Attn KV\nreduces creativity across\nall 3 scales (−67% at 4B)",
                 xy=(2.25, 29.0), xytext=(1.05, 76.0),
                 fontsize=8.3, fontweight="bold", color="#991B1B",
                 arrowprops=dict(arrowstyle="->", color="#DC2626", lw=1.3),

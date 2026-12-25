@@ -65,7 +65,7 @@ def main():
 
     # Panel A: Pooled 2-Seed Qwen3.5-4B (exp09 + exp11 = 288 Coding + 88 GSM8K)
     ax = axes[0]
-    labels_a = ["MBPP(144)\nPass@1", "UNSEEN\nHE(144) P@1", "ALL 288\nCoding P@1", "OOD GSM8K\n(88) P@1", "OOD GSM8K\n(88) P@4"]
+    labels_a = ["MBPP(144)\nPass@1", "Unseen\nHE(144) P@1", "All 288\nCoding P@1", "OOD GSM8K\n(88) P@1", "OOD GSM8K\n(88) P@4"]
     v0 = pooled_vals("Round0_Baseline")
     vs = pooled_vals("Standard_GRPO_FullAttnOnly_4B")
     va = pooled_vals("AsymHybrid_FullAttnOnly_Full_4B")
@@ -79,7 +79,7 @@ def main():
         ax.text(x[i],     vs[i] + 1.0, f"{vs[i]:.1f}", ha="center", va="bottom", fontsize=7.0, fontweight="bold", color="#065F46")
         ax.text(x[i] + w, va[i] + 1.0, f"{va[i]:.1f}", ha="center", va="bottom", fontsize=7.2, fontweight="bold", color="#1D4ED8")
 
-    ax.annotate("2-Seed Pooled Paired Tests (vs Std GRPO):\nALL 288 Coding: Wx p = 0.0084\nUNSEEN HumanEval: Wx p = 0.0049\nOOD GSM8K(88): Wx p = 0.0430 (vs R0: 0.0039)",
+    ax.annotate("2-Seed Pooled 2-Sided Tests (vs Std GRPO):\nAll 288 Coding: Wx p = 0.0168\nUnseen HumanEval: Wx p = 0.0097\nOOD GSM8K(88): p = 0.0859 (vs R0: 0.0078)",
                 xy=(1 + w, 53.5), xytext=(1.55, 69.0),
                 fontsize=7.3, fontweight="bold", color="#1E3A8A",
                 arrowprops=dict(arrowstyle="->", color="#2563EB", lw=1.2),
@@ -98,7 +98,7 @@ def main():
     st11 = e11["arms"]["Standard_GRPO_FullAttnOnly_4B"]["final_eval"]
     fa11 = e11["arms"]["AsymHybrid_FullAttnOnly_Full_4B"]["final_eval"]
     fh11 = e11["arms"]["AsymHybrid_FullHybrid_Full_4B"]["final_eval"]
-    labels_b = ["MBPP(80)\nPass@1", "UNSEEN\nHE(80) P@1", "OOD GSM8K\n(64) P@1", "OOD GSM8K\n(64) P@4"]
+    labels_b = ["MBPP(80)\nPass@1", "Unseen\nHE(80) P@1", "OOD GSM8K\n(64) P@1", "OOD GSM8K\n(64) P@4"]
     x2 = np.arange(len(labels_b))
     w2 = 0.20
     vals_b0 = [b11["mbpp80"]["summary"]["p1_pct"], b11["humaneval80"]["summary"]["p1_pct"], b11["gsm8k64"]["summary"]["p1_pct"], b11["gsm8k64"]["summary"]["p4_pct"]]
@@ -116,7 +116,7 @@ def main():
         ax.text(x2[i] + 0.5 * w2, vals_fa[i] + 0.9, f"{vals_fa[i]:.1f}", ha="center", va="bottom", fontsize=6.8, fontweight="bold", color="#1D4ED8")
         ax.text(x2[i] + 1.5 * w2, vals_fh[i] + 0.9, f"{vals_fh[i]:.1f}", ha="center", va="bottom", fontsize=6.6, fontweight="bold", color="#6D28D9")
 
-    ax.annotate("4B Adaptation Scope Law (exp11, seed=9090):\nUpdating 24 DeltaNet layers at 4B (FullHybrid)\nover-perturbs OOD (HE 40.6% vs 47.8%, p=0.006)\nIsolating AsymHybrid to 8 Full-Attn layers leads all splits",
+    ax.annotate("4B Adaptation Scope Law (seed=9090):\nUpdating 24 DeltaNet layers at 4B (FullHybrid)\nover-perturbs OOD (HE 40.6% vs 47.8%, p=0.0186)\nIsolating AsymHybrid to 8 Full-Attn layers leads all splits",
                 xy=(1 + 0.5 * w2, 51.5), xytext=(0.95, 65.5),
                 fontsize=7.1, fontweight="bold", color="#4C1D95",
                 arrowprops=dict(arrowstyle="->", color="#7C3AED", lw=1.2),
@@ -173,7 +173,7 @@ def main():
     l2, lb2 = ax2.get_legend_handles_labels()
     ax.legend(l1 + l2, lb1 + lb2, loc="upper right", fontsize=6.9, frameon=True, framealpha=0.95)
 
-    fig.suptitle("2-Seed Second-Scale Online RLVR Replication & Adaptation-Scope Law on Qwen/Qwen3.5-4B (exp09 + exp11)", fontsize=12.4, fontweight="bold", y=1.01)
+    fig.suptitle("2-Seed Second-Scale Online RLVR Replication & Adaptation-Scope Law on Qwen/Qwen3.5-4B", fontsize=12.4, fontweight="bold", y=1.01)
     plt.tight_layout()
     out = FIG_DIR / "fig9_exp09_4b_scale_replication.png"
     fig.savefig(out, bbox_inches="tight")

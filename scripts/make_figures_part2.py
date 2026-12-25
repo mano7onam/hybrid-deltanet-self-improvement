@@ -83,7 +83,7 @@ def make_fig4(e4: dict):
     # Shaded chasm at R4 between FullAttnOnly (25.0%) and DeltaNetOnly (6.2%)
     ax.annotate("", xy=(4.08, 25.0), xytext=(4.08, 6.2),
                 arrowprops=dict(arrowstyle="<->", color="#1E293B", lw=1.8))
-    ax.text(3.96, 15.6, "Single-seed N=32\ngap (variance-audited\nin exp05, N=64)", ha="right", va="center",
+    ax.text(3.96, 15.6, "Single-seed N=32\ngap (variance-audited\non Seed 777, N=64)", ha="right", va="center",
             fontsize=8.4, fontweight="bold", color="#1E293B",
             bbox=dict(boxstyle="round,pad=0.3", fc="#FFFBEB", ec="#D97706", lw=0.9))
     ax.annotate("DeltaNetOnly: 15.6% → 6.2%\n(N = 32 single seed)",
@@ -140,7 +140,7 @@ def make_fig4(e4: dict):
     ax.set_ylim(58.5, 75.0)
     ax.grid(True, linestyle="--", alpha=0.3)
 
-    fig.suptitle("Live 5-Arm Online Verifiable Self-Improvement (RLVR / GRPO) on 2026 Hybrid Qwen3.5-2B (3,200 Rollouts)", fontsize=13.0, fontweight="bold", y=1.01)
+    fig.suptitle("Live 5-Arm Online Verifiable Self-Improvement (RLVR / GRPO) on Hybrid Qwen3.5-2B (3,200 Rollouts)", fontsize=13.0, fontweight="bold", y=1.01)
     plt.tight_layout()
     out = FIG_DIR / "fig4_hybrid_rlvr_5arm_self_improvement.png"
     fig.savefig(out, bbox_inches="tight")
@@ -169,7 +169,7 @@ def make_fig5(e5: dict):
     for i in range(len(order)):
         ax.text(x[i] - w / 2, p1s[i] + 1.1, f"{p1s[i]:.1f}%", ha="center", va="bottom", fontsize=8.0, fontweight="bold", color=cols[i])
         ax.text(x[i] + w / 2, p8s[i] + 1.1, f"{p8s[i]:.1f}%", ha="center", va="bottom", fontsize=8.0, fontweight="bold", color=cols[i])
-    ax.annotate("Synthesis #1 vs Baseline:\nP@1 +11.2 pp (Wx p=0.0084)\nP@8 +16.6 pp (McN p=0.0193)",
+    ax.annotate("Synthesis #1 vs Baseline (2-sided):\nP@1 +11.2 pp (Wx p=0.0169)\nP@8 +16.6 pp (McN p=0.0386)",
                 xy=(3.15, 86.5), xytext=(1.05, 92.0),
                 fontsize=7.9, fontweight="bold", color="#1E3A8A",
                 arrowprops=dict(arrowstyle="->", color="#2563EB", lw=1.3),

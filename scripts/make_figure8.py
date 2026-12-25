@@ -69,14 +69,14 @@ def main():
     for i in range(len(arms)):
         ax.text(x[i] - w / 2, p1[i] + 0.9, f"{p1[i]:.1f}", ha="center", va="bottom", fontsize=7.0, fontweight="bold", color=cols[i])
         ax.text(x[i] + w / 2, p4[i] + 0.9, f"{p4[i]:.1f}", ha="center", va="bottom", fontsize=7.0, fontweight="bold", color=cols[i])
-    ax.annotate("#1 MBPP-257 Pass@1 (52.1%):\nAsym+FullHybrid beats Std FullHybrid:\n+4.1 pp P@1 (p=0.0083), +4.7 pp P@4 (p=0.0288)\nDN Rank-1 Sink: 83.76%→82.69% (EffR 8.70)",
+    ax.annotate("#1 MBPP-257 Pass@1 (52.1%):\nAsym+FullHybrid beats Std FullHybrid:\n+4.1 pp P@1 (p=0.0165), +4.7 pp P@4 (p=0.0576)\nDN Rank-1 Sink: 83.76%→82.69% (EffR 8.70)",
                 xy=(6 - w / 2, 56.8), xytext=(0.05, 77.5),
                 fontsize=7.3, fontweight="bold", color="#4C1D95",
                 arrowprops=dict(arrowstyle="->", color="#7C3AED", lw=1.2),
                 bbox=dict(boxstyle="round,pad=0.28", fc="#F5F3FF", ec="#7C3AED", lw=0.95))
     ax.set_xticks(x)
     ax.set_xticklabels([lbl for _, lbl, _, _ in arms], fontsize=7.5)
-    ax.set_ylabel("Official MBPP-test Accuracy (%)  [ALL N = 257]")
+    ax.set_ylabel("Official MBPP-test Accuracy (%)  [N = 257]")
     ax.set_title("A. In-Domain Code Self-Improvement (N = 257)")
     ax.set_ylim(0, 99)
     ax.grid(True, axis="y", linestyle="--", alpha=0.3)
@@ -91,14 +91,14 @@ def main():
     for i in range(len(arms)):
         ax.text(x[i] - w / 2, h1[i] + 0.6, f"{h1[i]:.1f}", ha="center", va="bottom", fontsize=7.0, fontweight="bold", color=cols[i])
         ax.text(x[i] + w / 2, h4[i] + 0.6, f"{h4[i]:.1f}", ha="center", va="bottom", fontsize=7.0, fontweight="bold", color=cols[i])
-    ax.annotate("#1 UNSEEN HumanEval (26.8% / 39.6%):\nAsym+FullHybrid beats Asym+FA (p=0.0034,\nP@4 14-5 p=0.0318) & Std FA (p=0.00021)\n2×2 Synergy on FA: p=0.0018 & p=0.0003",
+    ax.annotate("#1 Unseen HumanEval (26.8% / 39.6%):\nAsym+FullHybrid beats Asym+FA (p=0.0068)\n& Std FA (p=0.0004, P@4 21-5 p=0.0025)\n2×2 Synergy on FA: p=0.0037 & p=0.0006",
                 xy=(6 - w / 2, 29.8), xytext=(1.55, 43.0),
                 fontsize=7.3, fontweight="bold", color="#4C1D95",
                 arrowprops=dict(arrowstyle="->", color="#7C3AED", lw=1.2),
                 bbox=dict(boxstyle="round,pad=0.28", fc="#F5F3FF", ec="#7C3AED", lw=0.95))
     ax.set_xticks(x)
     ax.set_xticklabels([lbl for _, lbl, _, _ in arms], fontsize=7.5)
-    ax.set_ylabel("UNSEEN HumanEval Accuracy (%)  [ALL N = 164]")
+    ax.set_ylabel("Unseen HumanEval Accuracy (%)  [N = 164]")
     ax.set_title("B. Zero-Shot OOD Transfer & 2×2 Synergy (N = 164)")
     ax.set_ylim(0, 56.5)
     ax.grid(True, axis="y", linestyle="--", alpha=0.3)
@@ -113,7 +113,7 @@ def main():
     ax.bar(x, ua_he, width=0.58, bottom=ua_mb, color=cols, alpha=0.42, edgecolor=cols, linewidth=1.2, hatch="..", label="HumanEval-164 Unique Valid AST Algos")
     for i in range(len(arms)):
         ax.text(x[i], tot[i] + 6, f"{tot[i]}", ha="center", va="bottom", fontsize=7.9, fontweight="bold", color=cols[i])
-    ax.annotate("#1 ALL 421 Tasks (Asym+FullHybrid):\n42.3% P@1 / 56.5% P@4 / 449 Algos\nvs Std FullHybrid: P@1 p=0.0022, Algos p=1e-5\nvs Std FA: P@1 p=0.0009, P@4 p=0.0031",
+    ax.annotate("#1 All 421 Tasks (Asym+FullHybrid):\n42.3% P@1 / 56.5% P@4 / 449 Algos\nvs Std FullHybrid: P@1 p=0.0043, Algos p=1e-5\nvs Std FA: P@1 p=0.0017, P@4 p=0.0062",
                 xy=(6, tot[6] + 28), xytext=(-0.45, 502),
                 fontsize=7.2, fontweight="bold", color="#065F46",
                 arrowprops=dict(arrowstyle="->", color="#059669", lw=1.2),
@@ -121,12 +121,12 @@ def main():
     ax.set_xticks(x)
     ax.set_xticklabels([lbl for _, lbl, _, _ in arms], fontsize=7.5)
     ax.set_ylabel("Total Distinct Verified Python AST Algorithms")
-    ax.set_title("C. Verified Algorithmic Creativity (ALL 421 Tasks)")
+    ax.set_title("C. Verified Algorithmic Creativity (All 421 Tasks)")
     ax.set_ylim(0, 725)
     ax.grid(True, axis="y", linestyle="--", alpha=0.3)
     ax.legend(loc="upper left", fontsize=7.2, frameon=True, framealpha=0.95)
 
-    fig.suptitle("R = 8 Recursive Online RLVR, 2×2 Causal Ablation & Orthogonality to FullHybrid on ALL 421 Tasks (exp08 + exp10, Qwen3.5-2B)", fontsize=12.4, fontweight="bold", y=1.01)
+    fig.suptitle("R = 8 Recursive Online RLVR, 2×2 Causal Ablation & FullHybrid Orthogonality on All 421 Tasks (Qwen3.5-2B)", fontsize=12.4, fontweight="bold", y=1.01)
     plt.tight_layout()
     out = FIG_DIR / "fig8_exp08_r8_2x2_ablation_421tasks.png"
     fig.savefig(out, bbox_inches="tight")

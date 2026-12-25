@@ -116,7 +116,7 @@ def make_fig6(e6: dict):
     ax.grid(True, axis="y", linestyle="--", alpha=0.3)
     ax.legend(loc="upper right", fontsize=7.7, frameon=True, framealpha=0.94)
 
-    fig.suptitle("Mechanistic Origin of the Gated DeltaNet Rank-1 Sink & Long-Horizon KV-Eviction Phase Transition (exp06)", fontsize=12.8, fontweight="bold", y=1.01)
+    fig.suptitle("Mechanistic Origin of the Gated DeltaNet Rank-1 Sink & Long-Horizon KV-Eviction Phase Transition", fontsize=12.8, fontweight="bold", y=1.01)
     plt.tight_layout()
     out = FIG_DIR / "fig6_exp06_sink_origin_and_sliding_window.png"
     fig.savefig(out, bbox_inches="tight")
@@ -160,13 +160,13 @@ def make_fig7(e7: dict):
         ax.legend(loc="upper left", fontsize=8.0, frameon=True, framealpha=0.94)
 
         if pi == 0:
-            ax.annotate("2.45× Rep@1 vs Std (Wx p=0.0042)\nWipe FA: 2.3× Rep@4 (McN p=0.0059)",
+            ax.annotate("2.45× Rep@1 vs Std (Wx p=0.0085)\nWipe FA: 2.3× Rep@4 (McN p=0.0117)",
                         xy=(5 - w / 2, 18.2), xytext=(1.55, 36.8),
                         fontsize=7.6, fontweight="bold", color="#1E3A8A",
                         arrowprops=dict(arrowstyle="->", color="#2563EB", lw=1.2),
                         bbox=dict(boxstyle="round,pad=0.26", fc="#EFF6FF", ec="#2563EB", lw=0.9))
         else:
-            ax.annotate("Consistent across 4B:\n4.0× Blind Rep@1 (p=0.0205)\n3.0× Blind Rep@4 (p=0.0352)\n+5.6 pp over Standard",
+            ax.annotate("Consistent across 4B:\n4.0× Blind Rep@1 (p=0.0410)\n3.0× Blind Rep@4 (7-1, p=0.0703)\n+5.6 pp over Standard",
                         xy=(5 - w / 2, 18.6), xytext=(1.55, 25.5),
                         fontsize=7.6, fontweight="bold", color="#1E3A8A",
                         arrowprops=dict(arrowstyle="->", color="#2563EB", lw=1.2),
@@ -194,7 +194,7 @@ def make_fig7(e7: dict):
     ax.grid(True, axis="y", linestyle="--", alpha=0.3)
     ax.legend(loc="upper right", fontsize=8.0, frameon=True, framealpha=0.94)
 
-    fig.suptitle("Dissecting the Failure-Anchor Trap & Teacher-Free Self-Repair Across 2B & 4B (2,088 Verified Executions, exp07)", fontsize=12.8, fontweight="bold", y=1.01)
+    fig.suptitle("Dissecting the Failure-Anchor Trap & Teacher-Free Self-Repair Across 2B & 4B (2,088 Verified Executions)", fontsize=12.8, fontweight="bold", y=1.01)
     plt.tight_layout()
     out = FIG_DIR / "fig7_exp07_failure_anchor_trap_2b_4b.png"
     fig.savefig(out, bbox_inches="tight")

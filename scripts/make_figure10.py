@@ -63,7 +63,7 @@ def main():
             "Qwen/Qwen3.5-2B",
             "A. Qwen3.5-2B (51 Verified Failures)",
             44.0,
-            "vs Std B=5 (0.85× gen toks):\nRep@1 2.50× (p=0.0034)\nRep@4 vs @5: 29.4% vs 15.7%\n(9-2, McNemar p=0.0327)",
+            "vs Std B=5 (0.85× gen toks):\nRep@1 2.50× (p=0.0069)\nRep@4 vs @5: 29.4% vs 15.7%\n(9-2, McNemar p=0.0654)",
             (4 + w / 2, 31.2),
             (0.02, 32.8),
         ),
@@ -71,7 +71,7 @@ def main():
             "Qwen/Qwen3.5-4B",
             "B. Qwen3.5-4B (36 Hard Failures)",
             37.0,
-            "vs Blind B=5 (0.91× gen toks):\nRep@1 5.0× (p=0.0078)\nRep@4 vs @5: 25.0% vs 8.3%\n(7-1, McNemar p=0.0352)",
+            "vs Blind B=5 (0.91× gen toks):\nRep@1 5.0× (p=0.0156)\nRep@4 vs @5: 25.0% vs 8.3%\n(7-1, McNemar p=0.0703)",
             (4 + w / 2, 27.0),
             (1.15, 27.6),
         ),
@@ -130,7 +130,7 @@ def main():
 
     # Vertical reference line at SelfDiagnose gen tokens
     ax.axvline(pooled_gt[4], color="#2563EB", linestyle=":", linewidth=1.3, alpha=0.75)
-    ax.annotate("Pareto Efficiency (Pooled N = 87):\nSelfDiag+Reset (B=4) uses 12.3% FEWER\ngenerated tokens than Std B=5 (565 vs 644)\nyet wins Rep@1 (16.1% vs 9.2%, p=0.0097)\n& Rep@B (27.6% vs 18.4%, 12-4 p=0.0384)",
+    ax.annotate("Pareto Efficiency (Pooled N = 87, 2-sided):\nSelfDiag+Reset (B=4) uses 12.3% fewer\ngenerated tokens than Std B=5 (565 vs 644)\nyet wins Rep@1 (16.1% vs 9.2%, p=0.0193)\n& Rep@B (27.6% vs 18.4%, 12-4 p=0.0768)",
                 xy=(pooled_gt[4], pooled_rB[4] + 0.5), xytext=(486, 31.8),
                 fontsize=7.3, fontweight="bold", color="#065F46",
                 arrowprops=dict(arrowstyle="->", color="#059669", lw=1.2),
@@ -143,7 +143,7 @@ def main():
     ax.set_ylim(12.0, 41.0)
     ax.grid(True, linestyle="--", alpha=0.3)
 
-    fig.suptitle("Exact Token- & Compute-Matched Fairness Audit: SelfDiagnose+CleanReset (B=4) vs +25% Extra-Rollout (B=5) Baselines (exp10b)", fontsize=12.4, fontweight="bold", y=1.01)
+    fig.suptitle("Exact Token- & Compute-Matched Fairness Audit: SelfDiagnose+CleanReset (B=4) vs +25% Extra-Rollout (B=5) Baselines", fontsize=12.4, fontweight="bold", y=1.01)
     plt.tight_layout()
     out = FIG_DIR / "fig10_exp10b_token_matched_repair_audit.png"
     fig.savefig(out, bbox_inches="tight")
